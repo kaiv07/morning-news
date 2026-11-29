@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-29",
+  "headline": "Kai, Spain votes today, and Wall Street gets one Monday session to dodge its worst November since 2008.",
+  "subline": "A Fed hike on December 9 is 94-to-97-percent priced, November payrolls land Friday, and bitcoin sits just under $60,000.",
+  "asof": "Weekend edition · Sunday ~6:45 AM ET · indexes are Friday's half-day close; gold and oil are Friday trading; bitcoin as of Saturday night · every figure links to a source below",
+  "strip": [
+    {"label": "S&P 500", "value": "7,297.49", "delta": "+1.60%", "dir": "up"},
+    {"label": "Nasdaq", "value": "24,129.50", "delta": "+2.30%", "dir": "up"},
+    {"label": "Dow", "value": "50,774.94", "delta": "+1.18%", "dir": "up"},
+    {"label": "10-yr yield", "value": "4.85%", "delta": "−0.06", "dir": "down"},
+    {"label": "Gold", "value": "$3,666.56", "delta": "+2.81%", "dir": "up"},
+    {"label": "WTI crude", "value": "$86.57", "delta": "+2.0%", "dir": "up"},
+    {"label": "Bitcoin", "value": "$59,362", "delta": "−0.5%", "dir": "down"}
+  ],
+  "history": {"spx": 7297.49, "y10": 4.85, "btc": 59362},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "AI names led Friday's half-day rally",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-1-6-percent-nasdaq-up-2-3-percent-vix-24-half-day-november-27-2026",
+          "sentence": "The S&P 500 rose 1.60% to 7,297.49 and the Nasdaq 2.30% in Friday's shortened session as battered AI stocks bounced, leaving the S&P down 3.7% for November with one session to go, per The Company Chronicle."
+        },
+        {
+          "title": "Monday decides November's place in history",
+          "url": "https://247wallst.com/investing/2026/11/28/one-day-left-the-sp-500-needs-a-huge-monday-to-avoid-its-worst-november-since-2008/",
+          "sentence": "The S&P 500 needs an outsized Monday to avoid logging its worst November since 2008, per 24/7 Wall St."
+        },
+        {
+          "title": "The 10-year ended the week at 4.85%",
+          "url": "https://247wallst.com/cards/buyers-are-paying-up-for-duration-even-with-inflation-runnin-macro-release-01m8ftq6tgw44v2gnwq1gh72x1",
+          "sentence": "The benchmark yield slipped six basis points to 4.85% as of Friday evening, with buyers paying up for duration even with inflation running hot, per 24/7 Wall St."
+        },
+        {
+          "title": "A December hike is almost fully priced",
+          "url": "https://marketintellabs.com/research/december-fed-rate-hike-odds",
+          "sentence": "CME FedWatch pricing puts a quarter-point hike at the December 8–9 meeting at 94 to 97 percent, with a 3-to-10-percent chance of a half-point move, per Market Intel Labs — and November payrolls on Friday are the last big input."
+        },
+        {
+          "title": "Gold and oil climbed into the weekend",
+          "url": "https://www.tokenpost.com/news/investing/63264",
+          "sentence": "Spot gold rose 2.81% to $3,666.56 an ounce and WTI crude 2% to $86.57 in Friday trading, with silver up about 7%, per TokenPost."
+        },
+        {
+          "title": "Black Friday online spending set a record",
+          "url": "https://thecompanychronicle.com/story/adobe-black-friday-online-13-1-billion-up-11-percent-november-28-2026",
+          "sentence": "Shoppers spent a record $13.1 billion online, up 11% from last year, while store visits fell 2.2%, and Adobe projects $15.1 billion for Cyber Monday tomorrow, per The Company Chronicle."
+        },
+        {
+          "title": "Bitcoin holds just under $60,000",
+          "url": "https://bravenewcoin.com/insights/crypto-news-today-bitcoin-price-risks-a-55k-breakdown-ethereum-faces-rsi-extremes-and-xrp-defends-0-93-support",
+          "sentence": "Bitcoin traded near $59,362 on Saturday — down more than half from highs near $126,000, with daily RSI around 26 and traders watching $55,150 as the level where leveraged longs could start cascading — per Brave New Coin."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Spain elects a new parliament today",
+          "url": "https://www.thestar.com.my/news/world/2026/11/09/spain039s-right-well-ahead-in-polls-for-november-29-election",
+          "sentence": "Polls ahead of today's snap election give Feijóo's People's Party a clear lead over Sánchez's Socialists, with the right bloc of PP and Vox projected near 200 of 350 seats, per Reuters."
+        },
+        {
+          "title": "US disables another ship testing Iran blockade",
+          "url": "https://www.pbs.org/newshour/world/u-s-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports",
+          "sentence": "The US military said it disabled another merchant vessel that tried to breach the naval blockade on Iranian ports, as Tehran vowed to confront the operation, per AP reporting carried by PBS."
+        },
+        {
+          "title": "Victoria ends 12 years of Labor government",
+          "url": "https://openchronicle.org/2026/11/28/global-news-brief-key-developments-around-the-world-november-28-2026/",
+          "sentence": "Australia's Victoria elected a Liberal-National Coalition government, with Jess Wilson set to become premier as counting continues, per Open Chronicle's preliminary report."
+        },
+        {
+          "title": "The 100th Macy's parade marched on Saturday",
+          "url": "https://openchronicle.org/2026/11/28/global-news-brief-key-developments-around-the-world-november-28-2026/",
+          "sentence": "New York got its Thanksgiving parade two days late, held Saturday after its weather postponement, per Open Chronicle."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "Nvidia pauses Southeast Asia server shipments",
+          "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026",
+          "sentence": "Nvidia told server partners to pause shipments to Malaysia, Singapore, Thailand and Indonesia, and warned specialized clouds against renting capacity to Chinese firms, per The Neuron's summary of Reuters reporting."
+        },
+        {
+          "title": "Tencent open-sources a model accelerator",
+          "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026",
+          "sentence": "Tencent's DFly2 speeds responses by predicting text ahead of the main model, claiming up to 81% higher throughput on DeepSeek-V4.1-Flash, The Neuron reports."
+        },
+        {
+          "title": "Canada's compute fund reaches C$1 billion",
+          "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026",
+          "sentence": "Ottawa added C$700 million to its AI Compute Access Fund, which will cover up to 80% of eligible computing costs on qualifying sovereign clouds, per The Neuron."
+        },
+        {
+          "title": "Microsoft documents AI-automated state hacking",
+          "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026",
+          "sentence": "Microsoft detailed state-backed hackers using the ARTEX framework to automate cyberattacks, while Switzerland reported five recent incidents involving AI agents, per The Neuron."
+        }
+      ]
+    }
+  ]
+}
