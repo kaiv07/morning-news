@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-30",
+  "headline": "Kai, markets enter the last session of a bruising November with their best week since April 2025 at their backs and a Fed hike all but priced.",
+  "subline": "Jensen Huang testifies on the Hill this week, Friday's jobs report decides December 9, and bitcoin starts the week under $60,000.",
+  "asof": "Pre-market · as of ~6:40 AM ET · index values are futures · every figure links to a source below",
+  "strip": [
+    {"label": "S&P 500 fut", "value": "7,344.50", "delta": "+0.50%", "dir": "up"},
+    {"label": "Nasdaq fut", "value": "27,021", "delta": "+0.96%", "dir": "up"},
+    {"label": "Dow fut", "value": "50,942", "delta": "+0.24%", "dir": "up"},
+    {"label": "10-yr yield", "value": "4.94%", "delta": "+0.09", "dir": "up"},
+    {"label": "Gold", "value": "$3,682.10", "delta": "+0.37%", "dir": "up"},
+    {"label": "WTI crude", "value": "$84.44", "delta": "+1.64%", "dir": "up"},
+    {"label": "Bitcoin", "value": "$59,226", "delta": "+1.10%", "dir": "up"}
+  ],
+  "history": {"spx": 7297.49, "y10": 4.94, "btc": 59226},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Futures extend the bounce into month-end",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html",
+          "sentence": "S&P 500 futures rose 0.50% and Nasdaq futures 0.96% early Monday after the strongest week since April 2025, with Chicago PMI and Dallas Fed manufacturing due today, per Yahoo Finance's live blog — the source for every figure in the strip above."
+        },
+        {
+          "title": "A December 9 hike is 95% priced",
+          "url": "https://www.riotimesonline.com/global-economy-briefing-november-30-2026/",
+          "sentence": "Polymarket puts 95.5% odds on a quarter-point rise at next week's meeting — a hike, not a cut — after October's hold drew two dissents in favor of one, per the Rio Times."
+        },
+        {
+          "title": "One Monday to dodge 2008 comparisons",
+          "url": "https://www.aol.com/articles/one-day-left-p-500-123839000.html",
+          "sentence": "Even after last week's rally, the S&P 500 needs a huge final session today to avoid logging its worst November since 2008, per AOL."
+        },
+        {
+          "title": "Jobs Friday is the week's main event",
+          "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report",
+          "sentence": "Friday's November payrolls, expected around 85,000 new jobs, are the decisive print ahead of the Fed's December 9 meeting, with job-openings and private-payrolls data landing first, per TipRanks."
+        },
+        {
+          "title": "Oil bounces into a 20% down month",
+          "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report",
+          "sentence": "WTI rose 1.5% to about $84 as attacks on tankers and Saudi energy facilities renewed supply concerns, yet crude is still set for a roughly 20% November slide, its first monthly drop in five months, per TipRanks."
+        },
+        {
+          "title": "Bitcoin logs its worst November since 2018",
+          "url": "https://finscans.com/news/2026/11/30/bitcoin-slips-23-in-november-marking-worst-monthly",
+          "sentence": "A 23% slide this month ended with bitcoin's first weekly close below $60,000 since mid-June, at $59,925, with $59,450 flagged as key support and Friday's jobs data the next macro catalyst, per FinScans."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Spain's right wins; Sánchez concedes",
+          "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority",
+          "sentence": "Pedro Sánchez conceded defeat in Spain's snap election as the conservative People's Party and far-right Vox won enough support to put a governing majority within reach, per Al Jazeera."
+        },
+        {
+          "title": "Zelensky offers a front-line ceasefire",
+          "url": "https://www.yahoo.com/news/world/articles/ukraine-ready-ceasefire-along-current-102529336.html",
+          "sentence": "Zelensky said Ukraine is ready for a ceasefire along the current front line, a concession he framed as a major compromise to get talks moving, per Yahoo News."
+        },
+        {
+          "title": "Pakistan sends troops to defend Saudi Arabia",
+          "url": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541",
+          "sentence": "Pakistan will send troops to Saudi Arabia to bolster the kingdom's defenses following Houthi attacks, per ABC News."
+        },
+        {
+          "title": "Israel approves stabilization-force pilot for Gaza",
+          "url": "https://monitor-the-situation.com/brief/2026-11-29",
+          "sentence": "Israel's cabinet approved a first pilot deployment of the International Stabilization Force charged with disarming Hamas under the 2025 ceasefire, per the Monitor the Situation brief."
+        },
+        {
+          "title": "Magnitude 5 quake rattles Los Angeles",
+          "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-november-29th-170026863.html",
+          "sentence": "A magnitude 5 earthquake struck the Los Angeles area near Manhattan Beach and the El Segundo refinery, per Yahoo News' Sunday bulletin."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "Huang heads to Capitol Hill",
+          "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report",
+          "sentence": "Nvidia's CEO faces multiple congressional hearings this week on whether his alleged relationship with a suspected Chinese spy poses a national-security risk, after the stock surged 20% last week, per TipRanks."
+        },
+        {
+          "title": "An AI software earnings gauntlet this week",
+          "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report",
+          "sentence": "Marvell, Salesforce, Snowflake, Okta, Credo and C3.ai all report this week, a stacked test of AI software and networking demand, per TipRanks."
+        },
+        {
+          "title": "CoreWeave and Nebius risk Nasdaq-100 exit",
+          "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report",
+          "sentence": "Both AI-infrastructure names face the risk of dropping out of the Nasdaq-100 — a measure of how far the neocloud trade has retraced, per TipRanks."
+        },
+        {
+          "title": "November's frontier model releases stack up",
+          "url": "https://tecadmin.net/november-2026-ai-model-releases/",
+          "sentence": "OpenAI's GPT-6.2, Google's Gemini 4 Neon and Anthropic's Fable 5.2 all shipped within the month, per TecAdmin's November roundup."
+        },
+        {
+          "title": "Search's AI Mode reaches into Wallet and Drive",
+          "url": "https://dentro.de/ai/news/",
+          "sentence": "Google added Wallet, Drive and the Gemini app to Search's opt-in Personal Intelligence mode, with Wallet rolling out first, per Dentro's AI news log."
+        }
+      ]
+    }
+  ]
+}
