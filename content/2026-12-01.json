@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-01",
+  "headline": "Kai, December opens green after the worst November since 2008, with a Fed hike eight days out and Nvidia's Huang on the Hill today.",
+  "subline": "ISM and JOLTS this morning, Brent near $92 on Hormuz attacks, and bitcoin back above $60,000.",
+  "asof": "Pre-market · as of ~6:40 AM ET · index values are futures · every figure links to a source below",
+  "strip": [
+    {"label": "S&P 500 fut", "value": "7,387", "delta": "+0.49%", "dir": "up"},
+    {"label": "Nasdaq fut", "value": "27,295", "delta": "+0.72%", "dir": "up"},
+    {"label": "Dow fut", "value": "50,962", "delta": "+0.22%", "dir": "up"},
+    {"label": "10-yr yield", "value": "4.92%", "delta": "−0.01", "dir": "down"},
+    {"label": "Gold", "value": "$3,680.20", "delta": "+0.39%", "dir": "up"},
+    {"label": "WTI crude", "value": "$83.45", "delta": "+1.27%", "dir": "up"},
+    {"label": "Bitcoin", "value": "$61,302", "delta": "+3.38%", "dir": "up"}
+  ],
+  "history": {"spx": 7344.73, "y10": 4.92, "btc": 61301.69},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "A December 9 hike is 99.6% priced",
+          "url": "https://finance.yahoo.com/economy/policy/articles/bond-buyers-pulling-10-treasury-200316143.html",
+          "sentence": "CME FedWatch puts 99.6% odds on a quarter-point rise next Wednesday, yet bond buyers have pulled the 10-year yield from its 5.15% mid-November peak back to the low 4.9s — a bet growth is slowing, per Yahoo Finance."
+        },
+        {
+          "title": "Futures open December higher; ISM and JOLTS today",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html",
+          "sentence": "Dip-buyers returned to chips after tech's near-10% November, with ISM manufacturing seen at 54.9 and October job openings at 7.33 million this morning, and Marvell, Okta and MongoDB after the close, per Yahoo Finance's live blog — the source for every figure in the strip above."
+        },
+        {
+          "title": "Worst November since 2008, closed with a rally",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
+          "sentence": "Monday's 0.65% rise took the S&P 500 to 7,344.73, but the index and the Nasdaq still logged their worst November since the financial crisis, per The Motley Fool."
+        },
+        {
+          "title": "Brent nears $92 as Hormuz attacks continue",
+          "url": "https://finscans.com/news/2026/12/01/brent-hits-9191-as-iran-tanker-attacks-fuel-supply",
+          "sentence": "Iran-linked attacks on tankers in the strait pushed Brent to $91.91 and kept a bid under crude despite talk of a supply surplus, per FinScans."
+        },
+        {
+          "title": "Bitcoin reclaims $60,000 after a 23% November",
+          "url": "https://fortune.com/article/price-of-bitcoin-11-30-2026/",
+          "sentence": "An overnight bounce of about 3% put the coin near $61,300, though Fortune's Monday snapshot had it 23% below a month earlier and 34% off its October 2025 record of $126,198."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Spain's PP and Vox open coalition talks",
+          "url": "https://www.10things.news/p/10-things-global-news-1st-december-21e",
+          "sentence": "With 132 and 52 seats — a 176-seat majority between them — the talks could bring the far right into Spain's government for the first time since Franco, per 10 Things' global briefing."
+        },
+        {
+          "title": "Estonia shuts its land border with Russia",
+          "url": "https://www.aljazeera.com/news/2026/11/15/estonia-to-close-border-crossings-with-russia-after-attack-on-drone-maker",
+          "sentence": "Tallinn is closing all road and pedestrian crossings for at least six months after an arson attack on a drone maker it blames on Moscow, which denies involvement, per Al Jazeera."
+        },
+        {
+          "title": "Russia hits Ukraine's energy grid overnight",
+          "url": "https://kyivindependent.com/russia-attacks-energy-infrastructure-in-several-regions-overnight-energy-ministry-says/",
+          "sentence": "Strikes damaged energy infrastructure across several regions, Ukraine's energy ministry said, capping a week in which Kyiv counted 79 attacks on energy and fuel sites, per the Kyiv Independent and 10 Things."
+        },
+        {
+          "title": "Kim Jong Un heads to Beijing",
+          "url": "https://www.10things.news/p/10-things-global-news-1st-december-21e",
+          "sentence": "Kim left for his first formal state visit to China at Xi Jinping's invitation, after efforts to arrange a meeting with Trump stalled, per 10 Things."
+        },
+        {
+          "title": "Trump urges Israel to hold off on Iran",
+          "url": "https://www.10things.news/p/10-things-global-news-1st-december-21e",
+          "sentence": "Trump pressed Israel not to launch new strikes while Gadi Eisenkot works against a December 6 deadline to form a government, per 10 Things."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "Huang faces the House behind closed doors",
+          "url": "https://www.benzinga.com/markets/equities/26/12/63735401/stock-market-today-dow-sp-500-and-nasdaq-100-futures-rise-as-investors-focus-on-jensen-huang-hearings-nvda-mrvl-rbrk-in-spotlight",
+          "sentence": "Nvidia's just-reinstated CEO begins a week of national-security testimony on chip exports — closed-door today, public on Thursday — with the stock in the spotlight, per Benzinga and Yahoo Finance."
+        },
+        {
+          "title": "Apple says OpenAI stole 481 trade secrets",
+          "url": "https://www.unite.ai/apple-seeks-to-amend-openai-lawsuit-with-481-asserted-trade-secrets/",
+          "sentence": "Apple is seeking to amend its July lawsuit to assert 481 trade secrets against OpenAI, calling them the tip of the iceberg, per Unite.AI."
+        },
+        {
+          "title": "Anthropic adds a 14-day brake on self-improvement",
+          "url": "https://www.10things.news/p/10-things-global-news-1st-december-21e",
+          "sentence": "New advanced models must now wait 14 days before helping improve their successors, and the next pre-training run slips by at least six weeks, per 10 Things."
+        },
+        {
+          "title": "Claude finds cryptographic weaknesses; no immediate threat",
+          "url": "https://www.anthropic.com/news/discovering-cryptographic-weaknesses",
+          "sentence": "Anthropic published research on model-discovered weaknesses in cryptographic implementations, which it says pose no immediate practical risk, per the company's research note."
+        },
+        {
+          "title": "Alphabet leads on AI search overhaul plans",
+          "url": "https://avaloncapitalresearch.substack.com/p/closing-bell-nov-30-2026",
+          "sentence": "A 7% Monday climb led the Nasdaq higher as Alphabet outlined AI-driven improvements to search, per Avalon Capital Research's closing wrap."
+        }
+      ]
+    }
+  ]
+}
