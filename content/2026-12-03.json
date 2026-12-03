@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-03",
+  "headline": "Kai, AI researchers rattled the math behind modern encryption — Washington wants faster upgrades, and bitcoin just lost twelve percent.",
+  "subline": "Futures lower with the ten-year at 5.08%, gold up 2.4%, and Jensen Huang in front of the Senate this morning.",
+  "asof": "Pre-market · as of ~6:35 AM ET · index values are futures · every figure links to a source below",
+  "strip": [
+    {"label": "S&P 500 fut", "value": "7,364", "delta": "−0.69%", "dir": "down"},
+    {"label": "Nasdaq fut", "value": "27,270", "delta": "−0.53%", "dir": "down"},
+    {"label": "Dow fut", "value": "50,977", "delta": "−0.69%", "dir": "down"},
+    {"label": "10-yr yield", "value": "5.08%", "delta": "+2 bp", "dir": "up"},
+    {"label": "Gold", "value": "$3,768", "delta": "+2.39%", "dir": "up"},
+    {"label": "WTI crude", "value": "$85.54", "delta": "−1.67%", "dir": "down"},
+    {"label": "Bitcoin", "value": "$52,687", "delta": "−12.12%", "dir": "down"}
+  ],
+  "history": {"spx": 7401.26, "y10": 5.08, "btc": 52686.69},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Bitcoin crashes to an eight-month low",
+          "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+          "sentence": "Bitcoin fell as much as 11% overnight to about $52,200 after the NSA and CISA urged faster migration to post-quantum encryption, a sell-off CoinDesk notes rests on a quantum threat to bitcoin that remains unproven."
+        },
+        {
+          "title": "Fed meets Tuesday; a hike is the base case",
+          "url": "https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting",
+          "sentence": "The FOMC decides December 9, and the debate is a quarter- versus half-point hike from today's 3.75–4.00% range after core CPI ran at a 3.7% annualized pace over three months, per J.P. Morgan Wealth Management."
+        },
+        {
+          "title": "Salesforce sinks on guidance, Snowflake soars",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+          "sentence": "Salesforce beat the third quarter with $11.63 billion in revenue but guided the fourth below consensus, while Snowflake jumped on strong results and an expanded Microsoft deal, per Yahoo Finance."
+        },
+        {
+          "title": "Heavy data day after a flat close",
+          "url": "https://journalarta.com/en/2026/12/03/sp-500-closes-at-7401-as-five-session-range-holds/",
+          "sentence": "The S&P 500 closed Wednesday at 7,401, per JournalArta, ahead of this morning's jobless claims, ISM services and October factory orders."
+        },
+        {
+          "title": "Iran resumes Hormuz attacks; oil shrugs",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+          "sentence": "Iran resumed attacks in the Strait of Hormuz but crude barely moved, with WTI near $85.54, per Yahoo Finance."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Trump asks Congress for $1.5 trillion defense budget",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094",
+          "sentence": "He argues the spending is needed to keep US military superiority as China expands its own budget, per Anadolu Agency."
+        },
+        {
+          "title": "Shutdown talks continue ahead of December 11 deadline",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094",
+          "sentence": "House Minority Leader Hakeem Jeffries said Democrats are negotiating a funding deal with Republicans and insisting it reflect their priorities, per Anadolu Agency."
+        },
+        {
+          "title": "Lebanese army clashes with Hezbollah supporters in Beirut",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094",
+          "sentence": "Fighting broke out in the capital as a UN envoy separately warned that Yemen has entered a dangerous downward spiral, per Anadolu Agency."
+        },
+        {
+          "title": "Germany condemns Russian drone strike near Kyiv embassy",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094",
+          "sentence": "Berlin said it will keep supporting Ukraine after the strike landed close to its diplomatic mission, per Anadolu Agency."
+        },
+        {
+          "title": "Trump declares Syria eligible for US military aid",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094",
+          "sentence": "The determination, signed November 20 and published in the Federal Register, opens the door to American defense equipment and services, per Anadolu Agency."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "Eight tech giants back the encryption upgrade push",
+          "url": "https://en.protothema.gr/2026/12/03/global-encryption-alert-apple-google-openai-and-anthropic-warn-of-new-ai-risks/",
+          "sentence": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle urged adopting NIST's post-quantum algorithms 'as soon as possible' after Anthropic reported an AI-found algorithm affecting two of the standards, per Protothema."
+        },
+        {
+          "title": "Huang testifies on chip smuggling this morning",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+          "sentence": "Nvidia's CEO tells the Senate Banking Committee the company did not knowingly divert chips to China and commits to stopping smuggling, per prepared remarks reported by Yahoo Finance."
+        },
+        {
+          "title": "Google passes Anthropic in OpenRouter spending",
+          "url": "https://finance.yahoo.com/technology/article/google-overtakes-anthropic-in-ai-model-spending-on-popular-ai-model-marketplace-200451906.html",
+          "sentence": "Google took 51.5% of combined customer spending across the two companies' models for the first time this year, a shift OpenRouter credits mostly to Gemini 4 Neon's coding performance, per Yahoo Finance."
+        },
+        {
+          "title": "Sanders calls AI a national emergency",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094",
+          "sentence": "The Vermont senator told the Senate that AI 'demands immediate and bold action from Congress,' per Anadolu Agency."
+        },
+        {
+          "title": "EU unveils its first fusion energy strategy",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094",
+          "sentence": "The European Commission's plan lays the groundwork for the bloc's first fusion power plants by 2034, per Anadolu Agency."
+        }
+      ]
+    }
+  ]
+}
