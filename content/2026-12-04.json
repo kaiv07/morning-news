@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-04",
+  "headline": "Kai, OpenAI's revenue has stalled and the AI trade is repricing — this morning's jobs report decides how hard the Fed swings next week.",
+  "subline": "Nasdaq futures off 2%, bitcoin at a two-year low near $50,500, and payrolls expected around 93,000 at 8:30.",
+  "asof": "Pre-market · as of ~6:40 AM ET · index values are futures · every figure links to a source below",
+  "strip": [
+    {"label": "S&P 500 fut", "value": "7,351", "delta": "−0.87%", "dir": "down"},
+    {"label": "Nasdaq fut", "value": "27,094", "delta": "−2.03%", "dir": "down"},
+    {"label": "Dow fut", "value": "51,123", "delta": "−0.22%", "dir": "down"},
+    {"label": "10-yr yield", "value": "5.08%", "delta": "±0 bp", "dir": "flat"},
+    {"label": "Gold", "value": "$3,661", "delta": "−2.93%", "dir": "down"},
+    {"label": "WTI crude", "value": "$82.76", "delta": "−1.90%", "dir": "down"},
+    {"label": "Bitcoin", "value": "$50,526", "delta": "−4.30%", "dir": "down"}
+  ],
+  "history": {"spx": 7405.98, "y10": 5.08, "btc": 50525.50},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Jobs day: payrolls at 8:30, consensus near 93,000",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+          "sentence": "November payrolls land at 8:30 AM ET with consensus near 93,000 jobs and unemployment steady at 4.1%, after the S&P 500 closed Thursday at 7,405.98, per Yahoo Finance and Quant500."
+        },
+        {
+          "title": "Waller leans 25, open to 50, for next week",
+          "url": "https://finance.yahoo.com/economy/article/feds-waller-leans-toward-quarter-point-rate-hike-in-december-open-to-50-basis-points-090000672.html",
+          "sentence": "The Fed's Christopher Waller says he leans toward a quarter-point rate hike at the December 8–9 meeting but is open to a half point, making today's print the swing vote, per Yahoo Finance."
+        },
+        {
+          "title": "AI stocks slide premarket on OpenAI report",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+          "sentence": "Nvidia, AMD and Micron each fell more than 3% in premarket trading on the OpenAI revenue report, after Seoul's KOSPI dropped about 5% overnight, per Yahoo Finance and Newsquawk."
+        },
+        {
+          "title": "Bitcoin hits a two-year low near $50,500",
+          "url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+          "sentence": "Bitcoin traded near $50,500 early Friday — down nearly 60% from its peak and in an eighth straight losing week, with a record $6.2 billion pulled from US spot ETFs in November, per Decrypt."
+        },
+        {
+          "title": "Oil falls anyway: glut outweighs Hormuz mines",
+          "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---4th-december-2026",
+          "sentence": "WTI slipped about 2% to $82.76 as traders cited a supply glut and risk-off sentiment — mines in Hormuz notwithstanding, the market's bigger worry is too much oil, per Newsquawk."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Iran says three tankers struck mines overnight",
+          "url": "https://thehill.com/policy/defense/6251729-strait-of-hormuz-mines-hit-3-tankers-iran-war/",
+          "sentence": "Iran's Revolutionary Guard said three oil tankers were damaged by suspected naval mines in the Strait of Hormuz overnight, and Tehran insists the strait stays closed, per The Hill."
+        },
+        {
+          "title": "Trump: no deal needed; blockade turned back 163 ships",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+          "sentence": "Trump said 'we don't think we need an agreement any longer' as CENTCOM reported its naval blockade of Iran has redirected 163 commercial vessels, per CBS News."
+        },
+        {
+          "title": "US threatens sanctions over shipping carbon tax",
+          "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---4th-december-2026",
+          "sentence": "Washington reportedly threatened sanctions against countries supporting a proposed global shipping carbon tax at the International Maritime Organization, per Newsquawk."
+        },
+        {
+          "title": "Musk gave a record $486 million in the midterms",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+          "sentence": "Elon Musk reportedly gave a record $486 million to super PACs during the midterm cycle, per reports cited by Yahoo Finance."
+        },
+        {
+          "title": "India's central bank surprises with a 50-point hike",
+          "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---4th-december-2026",
+          "sentence": "The Reserve Bank of India raised its repo rate by 50 basis points to 6.00%, double the move economists expected, per Newsquawk."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "OpenAI's run rate stalls near $50 billion",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+          "sentence": "The Wall Street Journal reports OpenAI ended November at a $50 billion annualized revenue run rate, roughly flat over two months and about 20% below internal guidance, per Yahoo Finance."
+        },
+        {
+          "title": "Huang: 'I should have been more careful'",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
+          "sentence": "Nvidia's CEO acknowledged to the Senate Banking Committee that 'computers are being smuggled with our chips in them,' saying he learned of some affiliates from media reports, per Yahoo Finance."
+        },
+        {
+          "title": "Tesla and SpaceX in 'heated' merger talks",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
+          "sentence": "CNBC reporting cited by Yahoo Finance says Tesla and SpaceX are negotiating a merger that could be agreed before Christmas, a roughly $3.6 trillion combination."
+        },
+        {
+          "title": "Gates sends Congress a 100-day AI plan",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+          "sentence": "Bill Gates warned Congress in a letter that AI will soon outperform people at most tasks and proposed a seven-step, 100-day action plan, per Yahoo Finance."
+        },
+        {
+          "title": "China's central bank studies AI's economic impact",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+          "sentence": "The People's Bank of China said it will assess AI's effect on the economy while keeping policy supportive, per Yahoo Finance."
+        }
+      ]
+    }
+  ]
+}
