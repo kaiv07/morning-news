@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-05",
+  "headline": "Kai, bitcoin broke $45,000 overnight — capping a week that brought a negative jobs print, a hobbled Nvidia, and a Fed still minded to hike.",
+  "subline": "Payrolls fell 6,000 in November, Nvidia delayed its 10-Q over the Huang probe, and the Warsh Fed meets Tuesday and Wednesday with hike bets intact.",
+  "asof": "Weekend edition · stocks, yield, gold and oil are Friday's close · bitcoin as of early Saturday · every figure links to a source below",
+  "strip": [
+    {"label": "S&P 500", "value": "7,297.07", "delta": "−1.5%", "dir": "down"},
+    {"label": "Nasdaq", "value": "24,186.78", "delta": "−2.4%", "dir": "down"},
+    {"label": "Dow", "value": "50,760.79", "delta": "−0.8%", "dir": "down"},
+    {"label": "10-yr yield", "value": "5.02%", "delta": "−5 bp", "dir": "down"},
+    {"label": "Gold", "value": "$3,793", "delta": "+1.6%", "dir": "up"},
+    {"label": "WTI crude", "value": "$83.07", "delta": "−1.5%", "dir": "down"},
+    {"label": "Bitcoin", "value": "$44,682", "delta": "−14%", "dir": "down"}
+  ],
+  "history": {"spx": 7297.07, "y10": 5.02, "btc": 44682},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Bitcoin breaks below $50,000, trades near $44,700",
+          "url": "https://www.bitpredict.io/crypto-news/2026-12-05",
+          "sentence": "The slide steepened overnight — down about 14% to $44,682 by early Saturday, with Glassnode logging a record $4 billion capitulation day, per Bitpredict, on fear that AI advances could eventually threaten bitcoin's encryption."
+        },
+        {
+          "title": "November payrolls fell 6,000; unemployment at 4.0%",
+          "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
+          "sentence": "Nonfarm payrolls shrank by 6,000 against expectations near a 90,000 gain while unemployment edged down to 4.0%, per Kitco, a miss that lifted gold 1.6% to $3,793."
+        },
+        {
+          "title": "Warsh's Fed still leans hike despite job losses",
+          "url": "https://247wallst.com/economy/2026/12/04/the-u-s-just-lost-6000-jobs-and-wage-growth-fell-behind-3-8-inflation-why-kevin-warshs-fed-is-still-poised-to-raise-rates-in-december/",
+          "sentence": "With wage growth now trailing 3.8% inflation, 24/7 Wall St. reports Kevin Warsh's Fed remains poised to raise rates at next week's meeting, job losses notwithstanding."
+        },
+        {
+          "title": "Nvidia delays its 10-Q; shares drop 8%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-plunge-8-report-161715001.html",
+          "sentence": "Nvidia fell 8% Friday after warning its quarterly filing will be delayed further amid the internal-controls investigation, per Yahoo Finance, with CBS News reporting the company blames senior management's failure to set 'an appropriate tone at the top.'"
+        },
+        {
+          "title": "S&P drops 1.5% Friday, flat on the week",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html",
+          "sentence": "The S&P 500 closed at 7,297.07, the Nasdaq fell 2.4% to 24,186.78 and the Dow slipped 0.8% to 50,760.79, leaving the S&P down 0.42 points over five sessions — a round trip to nowhere, per AP."
+        },
+        {
+          "title": "Yields and oil both eased after the jobs print",
+          "url": "https://globicus.com/daily-markets-2026-12-04/",
+          "sentence": "The 10-year Treasury yield slipped 5 basis points to 5.02% and WTI fell about 1.5% to $83.07, per Globicus, with EnergyNow pinning oil's slide on job-loss demand fears and swelling US inventories."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Houthi strike kills Syrian navy chief in Saudi Arabia",
+          "url": "https://www.nbcnews.com/world/saudi-arabia/navy-commander-4-syrian-officers-killed-houthi-attack-saudi-arabia-off-rcna612676",
+          "sentence": "A Houthi attack on a Saudi military base killed Syria's navy commander and three other Syrian officers, officials say, per NBC News."
+        },
+        {
+          "title": "Democrats reach 260 House seats after Minnesota recount",
+          "url": "https://www.yahoo.com/news/politics/articles/jake-johnsons-win-southern-minnesota-195902751.html",
+          "sentence": "Jake Johnson's recount win in southern Minnesota secured the party's 260th seat, per Yahoo News — its largest House majority since 1990."
+        },
+        {
+          "title": "Rubio to NATO: Russia not serious on peace",
+          "url": "https://www.yahoo.com/news/articles/rubio-says-russia-not-serious-214548670.html",
+          "sentence": "Secretary of State Rubio told NATO counterparts that Russia is not serious about a Ukraine peace deal, sources tell Reuters, per Yahoo News."
+        },
+        {
+          "title": "Five dead in fire at Russia's Sarov nuclear center",
+          "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/",
+          "sentence": "A fire at Russia's main nuclear-weapons research facility killed five staff, with officials reporting normal radiation levels and Russian media blaming an accidental gunpowder detonation, per CBS News."
+        },
+        {
+          "title": "DOJ moves to loosen leak-case press protections",
+          "url": "https://www.justsecurity.org/166927/early-edition-december-4-2026/",
+          "sentence": "The Justice Department sent the White House proposed revisions to its leak-case rules that could weaken protections for reporters, per Just Security's roundup."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "Washington orders a sprint to post-quantum encryption",
+          "url": "https://9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push",
+          "sentence": "Google, Anthropic, OpenAI and other major firms backed a joint federal statement urging migration to NIST post-quantum cryptography standards, per 9to5Google — the warning that lit the fuse under bitcoin."
+        },
+        {
+          "title": "Huang's Senate testimony widens the Nvidia mess",
+          "url": "https://www.justsecurity.org/166927/early-edition-december-4-2026/",
+          "sentence": "Jensen Huang admitted at a Senate hearing to continuing a relationship with an alleged Chinese spy, per Just Security's roundup, prompting a subpoena threat aimed at Commerce Secretary Lutnick."
+        },
+        {
+          "title": "AI labs to Washington: regulate us",
+          "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
+          "sentence": "Leaders at Anthropic, OpenAI and Google are saying plainly that they do not trust themselves to control what they are making, per Axios, in a joint plea for outside regulation."
+        },
+        {
+          "title": "OpenAI's GPT-6 Cyber widens across AWS Bedrock",
+          "url": "https://dev.to/autonomous/ai-news-december-3-2026-36j0",
+          "sentence": "OpenAI and AWS broadened access to GPT-6 Cyber on Amazon Bedrock, with credits for eligible customers and joint engineering support for security work, per Dev Community's AI roundup."
+        },
+        {
+          "title": "Energy Department convenes AI data-center grid forum",
+          "url": "https://dev.to/autonomous/ai-news-december-3-2026-36j0",
+          "sentence": "The DOE launched its Digital Infrastructure Innovation Forum, putting utilities, data-center operators, developers, state agencies and national labs in one room to coordinate data-center growth with grid planning, per Dev Community."
+        }
+      ]
+    }
+  ]
+}
