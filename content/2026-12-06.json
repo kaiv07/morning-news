@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-06",
+  "headline": "Kai, quantum fear carried bitcoin to a three-year low this weekend — and Wednesday the Fed hands down its final decision of the year, almost certainly a hike.",
+  "subline": "Saturday's low sat under $41,500, November payrolls went negative, and CPI lands Thursday.",
+  "asof": "Weekend edition · markets closed · indexes are Friday's close, bitcoin is Saturday midday · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500 (Fri)", "value": "7,297.07", "delta": "−1.5%", "dir": "down"},
+    {"label": "Nasdaq (Fri)", "value": "24,186.78", "delta": "−2.4%", "dir": "down"},
+    {"label": "Dow (Fri)", "value": "50,760.79", "delta": "−0.8%", "dir": "down"},
+    {"label": "10-yr yield (Fri)", "value": "5.02%", "delta": "−0.05", "dir": "down"},
+    {"label": "Gold (Fri)", "value": "$3,783.30", "delta": "+0.3%", "dir": "up"},
+    {"label": "WTI Jan (Fri)", "value": "$83.15", "delta": "−1.4%", "dir": "down"},
+    {"label": "Bitcoin (Sat)", "value": "$43,000", "delta": "−15%", "dir": "down"}
+  ],
+  "history": {"spx": 7297.07, "y10": 5.02, "btc": 43000},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Payrolls fell 6,000 in November",
+          "url": "https://finance.yahoo.com/economy/article/the-us-lost-jobs-last-month-unemployment-ticked-down-133629425html-140949325.html",
+          "sentence": "The US lost jobs outright last month and prior months were revised lower, while unemployment still ticked down to 4.0%, per Yahoo Finance."
+        },
+        {
+          "title": "The Fed hikes anyway on Wednesday",
+          "url": "https://www.axios.com/2026/12/04/payrolls-fed-rates-inflation-immigration",
+          "sentence": "A quarter-point increase looks near certain despite the payroll miss — inflation has overshot the target for nearly six straight years, wage growth has cooled to 3%, and the labor force shrank by 178,000 — per Axios."
+        },
+        {
+          "title": "Nvidia led Friday's chip rout",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/",
+          "sentence": "Nvidia fell 7.8% to $138.81 on fears it could miss its SEC quarterly filing deadline, pulling AMD down 8.0% and Broadcom 7.8%, per The Motley Fool."
+        },
+        {
+          "title": "Friday's close, by the numbers",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html",
+          "sentence": "The S&P 500 lost 1.5% to 7,297.07, the Nasdaq 2.4% to 24,186.78 and the Dow 0.8% to 50,760.79, while the 10-year yield eased to 5.02%, gold rose 0.3% to $3,783.30 and WTI crude settled at $83.15, per the AP via Yahoo Finance."
+        },
+        {
+          "title": "This week: FOMC Wednesday, CPI Thursday",
+          "url": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings",
+          "sentence": "The Fed's two-day meeting opens Tuesday with the decision Wednesday, November CPI follows Thursday, and Broadcom, Adobe and Costco report during the week, per Finviz."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "US destroys second mine-laying drone in Hormuz",
+          "url": "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists/",
+          "sentence": "Forces destroyed a second Iranian uncrewed mine-laying vessel this week as the threat to Strait of Hormuz shipping persists, per gCaptain."
+        },
+        {
+          "title": "F-16 down near Oman; pilot rescued by drone boat",
+          "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
+          "sentence": "The jet went down Friday in waters near the Strait of Hormuz and a drone boat pulled the pilot out in good condition; CENTCOM calls the cause under investigation, with an initial US review pointing to friendly fire, per Air & Space Forces Magazine."
+        },
+        {
+          "title": "Russia strikes Kyiv as peace envoys press on",
+          "url": "https://www.channel4.com/news/russia-strikes-kyiv-as-us-envoys-jared-kushner-and-steve-witkoff-continue-peace-talks",
+          "sentence": "Moscow hit Kyiv again while Kushner and Witkoff continued talks, per Channel 4, and US, Ukrainian and European officials met to align positions ahead of negotiations, per the Kyiv Independent."
+        },
+        {
+          "title": "Shutdown deadline is Friday; Iran funding in dispute",
+          "url": "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057",
+          "sentence": "Government funding runs out December 11 and limits on Iran war spending remain the main sticking point in Congress, per IBTimes."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "Anthropic found cracks in post-quantum math",
+          "url": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/",
+          "sentence": "An unreleased Claude model found a new way to attack the math behind two lattice-based encryption standards — no practical break, per Fortune, but markets did not wait for one."
+        },
+        {
+          "title": "NSA urges faster move to quantum-safe encryption",
+          "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+          "sentence": "Microsoft and Anthropic are among the firms telling customers 'do not ignore this' after the NSA urged national-security systems to speed their migration, per CNBC, even as officials say there is no immediate, widespread threat to today's cryptography, per Fortune."
+        },
+        {
+          "title": "OpenAI running about 20% behind its revenue target",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-falls-nearly-20-105843667.html",
+          "sentence": "Annualized revenue has stalled near $50 billion as GPT-6.2 demand disappoints, the WSJ reported via Yahoo Finance, and the report helped set off Friday's AI selloff, per GuruFocus."
+        },
+        {
+          "title": "Bitcoin touched levels last seen in 2023",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crash-showing-no-signs-170346406.html",
+          "sentence": "The rout took bitcoin from above $52,500 Thursday to lows under $41,500 Saturday before it steadied near $43,000, with ether at levels last seen in 2022, per Yahoo Finance. Binance pledged $10 million to post-quantum security research, and Musk said there is no immediate risk to crypto holdings, per the same report."
+        }
+      ]
+    }
+  ]
+}
