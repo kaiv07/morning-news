@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-07",
+  "headline": "Kai, OpenAI and Anthropic spent the weekend calling off the encryption panic — bitcoin bounced 10%, and the Fed sits down tomorrow.",
+  "subline": "A quarter-point hike is priced for Wednesday, Nvidia's 10-Q now waits until at least December 9, and Brent touched $92.70 on fresh Hormuz attacks.",
+  "asof": "Pre-market · futures as of 5:43 AM ET, bitcoin 1:51 AM ET · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500 fut.", "value": "7,305", "delta": "−0.02%", "dir": "flat"},
+    {"label": "Nasdaq fut.", "value": "26,938", "delta": "−0.39%", "dir": "down"},
+    {"label": "Dow fut.", "value": "50,809", "delta": "+0.20%", "dir": "up"},
+    {"label": "10-yr yield", "value": "5.03%", "delta": "—", "dir": "flat"},
+    {"label": "Gold", "value": "$3,773", "delta": "—", "dir": "flat"},
+    {"label": "Brent crude", "value": "$92.70", "delta": "+1.10%", "dir": "up"},
+    {"label": "Bitcoin", "value": "$48,284", "delta": "+10.3%", "dir": "up"}
+  ],
+  "history": {"spx": 7297.07, "y10": 5.03, "btc": 48284},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Bitcoin rebounds 10% toward $48,000",
+          "url": "https://cryptoticker.io/en/crypto-market-december-7-2026/",
+          "sentence": "Bitcoin traded at $48,284 early Monday, up 10.3% in 24 hours and about 18% above Saturday's low near $40,800, after the two labs' joint statement said the flaws pose no immediate public threat and leave NIST's post-quantum standards untouched, per CryptoTicker."
+        },
+        {
+          "title": "Fed meeting opens Tuesday; quarter-point hike priced",
+          "url": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report",
+          "sentence": "The two-day meeting starts Tuesday with the decision Wednesday, markets largely price a quarter-point hike to 4.00%–4.25% per the CME FedWatch Tool, and November CPI follows Thursday, per TipRanks."
+        },
+        {
+          "title": "Nvidia delays its 10-Q, flags material weaknesses",
+          "url": "https://premarketdaily.com/2026/12/07/jobs-shock-nvidias-filing-crisis-and-a-fed-decision-collide-in-one-week/",
+          "sentence": "Nvidia disclosed material weaknesses in its financial-reporting controls and will delay its quarterly filing until at least December 9, per PreMarket Daily, while Attorney General Todd Blanche said Sunday he does not believe the company or Jensen Huang broke the law, per The AI Rankings."
+        },
+        {
+          "title": "Futures steady after Friday's rout; Brent at $92.70",
+          "url": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report",
+          "sentence": "S&P 500 futures were off 0.02% and Dow futures up 0.20% by 5:43 AM ET, while Brent rose 1.10% to $92.70 on Iranian attacks on ships near the Strait of Hormuz, per TipRanks."
+        },
+        {
+          "title": "Hike odds hit 100% even as payrolls shrank",
+          "url": "https://www.schwab.com/learn/story/stock-market-update-open",
+          "sentence": "CME FedWatch odds of a December hike reached 100% soon after Friday's negative payrolls print, and the 10-year yield held at 5.04% that morning — above 5% for the first time in two weeks, per Schwab."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Eisenkot poised to replace Netanyahu this week",
+          "url": "https://www.timesofisrael.com/eisenkots-minority-government-is-on-its-way-and-netanyahu-wont-be-able-to-bring-it-down/",
+          "sentence": "Former IDF chief Gadi Eisenkot has lined up a four-party minority government with a confirmation vote expected this week — one that would end Benjamin Netanyahu's long tenure, per The Times of Israel."
+        },
+        {
+          "title": "Eight dead in attack on Barrick's Pakistan mine",
+          "url": "https://www.thestar.com.my/news/world/2026/12/05/militants-attack-barrick039s-reko-diq-project-in-pakistan-take-hostages",
+          "sentence": "Separatist militants attacked Barrick's Reko Diq copper-gold project in Balochistan and took workers hostage, per Reuters; eight were killed, including foreign workers, and 19 of 23 hostages were rescued, per 10 Things Global News."
+        },
+        {
+          "title": "Houthis hit Riyadh tower and island power plant",
+          "url": "https://www.10things.news/p/10-things-global-news-7th-december",
+          "sentence": "Houthi strikes hit Riyadh's Al Faisaliah Tower and a power plant on Farasan Island, with Saudi authorities reporting limited damage and no injuries, per The Guardian and Al Jazeera via 10 Things Global News."
+        },
+        {
+          "title": "CIA chief: Putin is getting rosy war reports",
+          "url": "https://www.10things.news/p/10-things-global-news-7th-december",
+          "sentence": "John Ratcliffe said Putin receives overly optimistic reports on a war he calls a strategic stalemate, estimating 700,000 Russians killed at casualty rates six to eight times Ukraine's, per CNN via 10 Things Global News."
+        },
+        {
+          "title": "MH370 search resumes after twelve years",
+          "url": "https://www.10things.news/p/10-things-global-news-7th-december",
+          "sentence": "Malaysia confirmed Ocean Infinity has restarted the southern Indian Ocean search, working up to 60 cumulative days on a contract that pays its $70 million only if wreckage is found, per Al Jazeera via 10 Things Global News."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "Labs confirm encryption flaws; browsers ditch P-256",
+          "url": "https://securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256",
+          "sentence": "OpenAI and Anthropic confirmed the AI-discovered cryptographic flaws in Saturday's joint statement as browser makers accelerate a move away from the P-256 curve, per SecurityWeek, with both labs planning to migrate their own systems to post-quantum standards in the first half of 2027, per The AI Rankings."
+        },
+        {
+          "title": "NSA weighs limits on AI cryptography research",
+          "url": "https://cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+          "sentence": "The NSA is weighing restrictions on AI-powered cryptography work in the wake of the labs' findings, Reuters reported, per CNBC."
+        },
+        {
+          "title": "OpenAI claims the last open Poincaré case",
+          "url": "https://theairankings.com/daily/2026-12-07/",
+          "sentence": "OpenAI posted papers Friday claiming its model found four-dimensional shapes that would settle the smooth Poincaré conjecture's final open case, and one of the two arguments has reportedly already been verified in the Lean proof checker, per The AI Rankings."
+        },
+        {
+          "title": "YouTube cuts off pay for AI-only songs",
+          "url": "https://theairankings.com/daily/2026-12-07/",
+          "sentence": "Fully AI-generated songs will stop earning YouTube Music and Premium subscription payouts though they stay on the platform, and a new detection tool will let artists request removal of AI voice clones, per The AI Rankings."
+        },
+        {
+          "title": "China's model week: MiniMax M4 and Qwen4 land",
+          "url": "https://theairankings.com/daily/2026-12-07/",
+          "sentence": "MiniMax launched the 2.74-trillion-parameter M4 at $0.80 per million input tokens, designed to run on Chinese chips including Huawei's, while Alibaba released Qwen4-35B-A3B for free commercial use, per The AI Rankings."
+        }
+      ]
+    }
+  ]
+}
