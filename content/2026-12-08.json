@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-08",
+  "headline": "Kai, the Fed convenes this morning with a quarter-point hike 95 percent priced — what it signals for 2027 is the real question.",
+  "subline": "Futures are green after Monday's chip rout, Nvidia's board fight lands in Delaware court, and bitcoin is holding near $48,000.",
+  "asof": "Pre-market · figures as of 4:19–5:45 AM ET · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500 fut.", "value": "7,271", "delta": "+0.55%", "dir": "up"},
+    {"label": "Nasdaq fut.", "value": "26,726", "delta": "+0.89%", "dir": "up"},
+    {"label": "Dow fut.", "value": "50,615", "delta": "+0.27%", "dir": "up"},
+    {"label": "10-yr yield", "value": "5.00%", "delta": "−0.02", "dir": "down"},
+    {"label": "Gold", "value": "$3,801", "delta": "+0.43%", "dir": "up"},
+    {"label": "Brent crude", "value": "$89.95", "delta": "+0.06%", "dir": "flat"},
+    {"label": "Bitcoin", "value": "$47,907", "delta": "−0.33%", "dir": "down"}
+  ],
+  "history": {"spx": 7222.54, "y10": 5.00, "btc": 47907},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Fed meeting opens; quarter-point hike 95% priced",
+          "url": "https://www.tipranks.com/news/stock-market-today-dec-8-markets-focus-on-feds-interest-rate-decision",
+          "sentence": "The two-day meeting starts today with the decision due Wednesday, CME FedWatch puts roughly 95 percent odds on a quarter-point increase, and investors are watching for signals on 2027 policy, per TipRanks."
+        },
+        {
+          "title": "Futures firm after chips dragged Monday's close",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
+          "sentence": "S&P 500 futures rose 0.55 percent and Nasdaq futures 0.89 percent early Tuesday as chip stocks steadied after two days of AI-driven selling that left the S&P down 1.02 percent and the Nasdaq down 1.49 percent Monday, per Yahoo Finance."
+        },
+        {
+          "title": "Tesla sheds record $168 billion as SpaceX talks collapse",
+          "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-falls-1-5-as-tesla-and-chipmakers-slide-ahead-of-the-fed-dec-7-2026/",
+          "sentence": "Tesla fell 10.36 percent to $368.12 after the two companies' special committees could not agree on terms including valuation, per an AP-based closing wrap, a one-day wipeout Yahoo Finance calls a record $168 billion."
+        },
+        {
+          "title": "Bitcoin steadies near $48,000, down 38% in a month",
+          "url": "https://fortune.com/article/price-of-bitcoin-12-07-2026/",
+          "sentence": "It traded at $47,907 early Tuesday per Yahoo Finance — down 38.68 percent from $75,803 a month ago per Fortune — holding Sunday's rebound as last week's quantum-security panic keeps fading."
+        },
+        {
+          "title": "Today: NFIB and productivity data; AutoZone, GameStop report",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
+          "sentence": "NFIB small-business optimism (98.4 expected) and final Q3 productivity (+4.2 percent expected) lead the docket, with AutoZone, GameStop, Lululemon and Synopsys on the earnings slate, per Yahoo Finance."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Iran offers to reopen Hormuz on seven conditions",
+          "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+          "sentence": "Tehran says it would reopen the strait within two days if the US releases frozen funds, lifts sanctions and ends its naval blockade, per Al Jazeera, while Trump says Iran is 'at the end of the road.'"
+        },
+        {
+          "title": "Russian strikes kill 12; Zelensky presses Washington",
+          "url": "https://justsecurity.org/167115/early-edition-december-7-2026",
+          "sentence": "Overnight attacks killed at least 12 people across Ukraine, per Reuters, and Zelensky urged the US to drop 'soft steps' in favor of stronger sanctions pressure on Moscow, via Just Security's roundup."
+        },
+        {
+          "title": "Washington warns Machado camp off US oil deals",
+          "url": "https://latinamericadailybriefing.substack.com/p/washington-warns-machado-off-its",
+          "sentence": "The White House told Venezuela's incoming opposition not to interfere with US oil contracts after a Machado adviser suggested they could be reviewed, per the Latin America Daily Briefing."
+        },
+        {
+          "title": "Bolton sentenced to six months over classified files",
+          "url": "https://justsecurity.org/167115/early-edition-december-7-2026",
+          "sentence": "The former national security adviser received a six-month prison sentence for mishandling classified information, per the Wall Street Journal, via Just Security's roundup."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "Nvidia shareholder suit targets Huang's eleven-day return",
+          "url": "https://finance.yahoo.com/technology/article/nvidias-secret-agreement-shareholder-lawsuit-send-stock-lower-211322549.html",
+          "sentence": "A Delaware Chancery suit says the board failed its duties by reinstating Jensen Huang as CEO 11 days after he resigned, per Bloomberg via Yahoo Finance, which also reports the 10-Q stays delayed while the board investigates him — the stock closed down 5.72 percent Monday."
+        },
+        {
+          "title": "OpenAI growth stalls near $50 billion run rate",
+          "url": "https://dapta.ai/blog-posts/ai-news-ai-encryption-crack/",
+          "sentence": "The Wall Street Journal reports OpenAI ended November around $50 billion in annualized revenue, nearly 20 percent below its internal target, while newly public Anthropic trades near a $1.5 trillion valuation, per Dapta's roundup."
+        },
+        {
+          "title": "Amodei backs a global AI pause — only with China",
+          "url": "https://uk.finance.yahoo.com/news/anthropic-boss-backs-global-ai-065305081.html",
+          "sentence": "In a Sunday X post the Anthropic CEO endorsed a 'truly global, verifiable pause' only if China joins, rated the odds very low, and said neither Anthropic nor the US industry should pause unilaterally, per Yahoo Finance UK."
+        },
+        {
+          "title": "Amazon ships Ergo, its first open-weights model",
+          "url": "https://dapta.ai/blog-posts/ai-news-ai-encryption-crack/",
+          "sentence": "Launched at re:Invent free for commercial use and aimed at coding and agents, Ergo arrives alongside Trainium3SR, a chip system Amazon says runs the model several times faster, per Dapta's roundup."
+        }
+      ]
+    }
+  ]
+}
