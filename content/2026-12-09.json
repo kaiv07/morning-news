@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-09",
+  "headline": "Kai, hike day: the Fed is expected to push rates to 4.00–4.25 percent at 2 p.m., its second increase of the year, and futures are leaning lower into it.",
+  "subline": "Warsh speaks at 2:30, Broadcom reports after the close, and bitcoin sits near $48,000 — still down roughly a third over the past month.",
+  "asof": "Pre-market · futures and prices as of ~4:20 AM ET · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500 fut.", "value": "7,228", "delta": "−0.46%", "dir": "down"},
+    {"label": "Nasdaq fut.", "value": "26,488", "delta": "−0.84%", "dir": "down"},
+    {"label": "Dow fut.", "value": "50,602", "delta": "−0.35%", "dir": "down"},
+    {"label": "10-yr yield", "value": "5.00%", "delta": "±0.00", "dir": "flat"},
+    {"label": "Gold", "value": "$3,801", "delta": "+0.11%", "dir": "up"},
+    {"label": "WTI crude", "value": "$82.27", "delta": "−0.02%", "dir": "flat"},
+    {"label": "Bitcoin", "value": "$48,315", "delta": "+1.70%", "dir": "up"}
+  ],
+  "history": {"spx": 7257.08, "y10": 5.00, "btc": 48315},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Fed decision at 2 p.m.; quarter-point hike expected",
+          "url": "https://premarketdaily.com/2026/12/09/fed-rate-decision-and-broadcom-earnings-put-markets-on-edge/",
+          "sentence": "CME FedWatch odds sit above 95 percent for an increase to 4.00–4.25 percent — the second hike of the year after September's — with Chair Warsh's press conference at 2:30 PM ET, per Premarket Daily."
+        },
+        {
+          "title": "Futures slip as tech rotation carries into hike day",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+          "sentence": "S&P 500 futures are off 0.46 percent and Nasdaq futures 0.84 percent after money rotated out of tech following Tuesday's gains, with the semiconductor ETF SOXX down nearly 2 percent, per Yahoo Finance."
+        },
+        {
+          "title": "Broadcom reports tonight; Adobe and Chewy also due",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+          "sentence": "Broadcom's shares are down 21 percent over six months heading into the after-the-bell print, and Campbell's and Vail Resorts round out the day's earnings, per Yahoo Finance."
+        },
+        {
+          "title": "Bitcoin steadies near $48,000 after a brutal month",
+          "url": "https://fortune.com/article/price-of-bitcoin-12-08-2026/",
+          "sentence": "It traded at $47,441.64 Tuesday morning — down about 37 percent from a month earlier and well under half its October 2025 record of $126,198 — per Fortune."
+        },
+        {
+          "title": "Housing data and wholesale inventories open hike day",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+          "sentence": "MBA mortgage applications, existing home sales and wholesale inventories all land before the statement — today they are the undercard, per Yahoo Finance."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "AfD takes its first German state premiership",
+          "url": "https://www.10things.news/p/10-things-global-news-9th-december-ba1",
+          "sentence": "Ulrich Siegmund, 36, was elected premier of Saxony-Anhalt on the party's 43.8 percent September win — the first far-right party to govern a German state since the Nazi era, per 10 Things Global News."
+        },
+        {
+          "title": "Houthi missiles hit Riyadh's Kingdom Tower, wounding 13",
+          "url": "https://www.10things.news/p/10-things-global-news-9th-december-ba1",
+          "sentence": "It was the third strike on a Riyadh building in a week as Yemen's war reaches the Saudi capital's center, per 10 Things Global News."
+        },
+        {
+          "title": "Afghanistan hits Pakistani military sites in Balochistan",
+          "url": "https://www.10things.news/p/10-things-global-news-9th-december-ba1",
+          "sentence": "Kabul cast the strikes, which left 24 military and intelligence personnel killed or wounded, as retaliation for Pakistani airstrikes, per 10 Things Global News."
+        },
+        {
+          "title": "US piles new sanctions on Iran's oil shipping",
+          "url": "https://www.10things.news/p/10-things-global-news-9th-december-ba1",
+          "sentence": "Treasury Secretary Bessent said Iran's economy is collapsing, with Treasury projecting a 25 percent output contraction by March 2027, per 10 Things Global News."
+        },
+        {
+          "title": "Macron orders eight more nuclear reactors by 2050",
+          "url": "https://www.10things.news/p/10-things-global-news-9th-december-ba1",
+          "sentence": "The new units come on top of six already planned, and EDF will study a third wave by 2030, per 10 Things Global News."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "NYT sues SpaceX's AI unit over Grok",
+          "url": "https://aienews.org/digest/2026-12-08/",
+          "sentence": "The suit, filed in San Francisco federal court, alleges Grok was built by copying Times content, per AI News' December 8 digest."
+        },
+        {
+          "title": "Microsoft asks Congress for power to halt models",
+          "url": "https://aienews.org/digest/2026-12-08/",
+          "sentence": "President Brad Smith called on governments to control cutting-edge AI development in a 5,000-word post that marks a sharp turn from the industry line, per AI News."
+        },
+        {
+          "title": "Google ships Nano Banana 3 image model",
+          "url": "https://aienews.org/digest/2026-12-08/",
+          "sentence": "Google calls it its best image model yet and is wiring it into Search and Gemini with image editing and custom styles, per AI News."
+        },
+        {
+          "title": "OpenAI, Microsoft, Nvidia, Notion form context-standards group",
+          "url": "https://aienews.org/digest/2026-12-08/",
+          "sentence": "The Interoperable Context working group will write standards for moving a user's context between AI agents, per AI News."
+        },
+        {
+          "title": "DatologyAI raises $100 million at $1 billion",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
+          "sentence": "Bain Capital Ventures and New Enterprise Associates co-led the Series B for the training-data curation startup, per The Neuron."
+        }
+      ]
+    }
+  ]
+}
