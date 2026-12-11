@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-11",
+  "headline": "Kai, the CPI answered back and three percent came off everything — this morning, flat futures count as a win.",
+  "subline": "Sticky inflation met an AI-financing scare in Thursday's rout; Israel swore in a new prime minister; government funding runs out at midnight.",
+  "asof": "Pre-market · futures as of ~6:15 AM ET, other figures ~4:30 AM ET · every figure links to a source below",
+  "strip": [
+    {"label": "S&P 500 fut", "value": "7,055", "delta": "+0.02%", "dir": "flat"},
+    {"label": "Nasdaq 100 fut", "value": "26,051", "delta": "+0.14%", "dir": "up"},
+    {"label": "Dow fut", "value": "49,198", "delta": "+0.03%", "dir": "flat"},
+    {"label": "10-yr yield", "value": "4.93%", "delta": "−0.01", "dir": "flat"},
+    {"label": "Gold", "value": "$3,754", "delta": "+0.2%", "dir": "up"},
+    {"label": "WTI crude", "value": "$77.90", "delta": "−4.9%", "dir": "down"},
+    {"label": "Bitcoin", "value": "$46,548", "delta": "−2.5%", "dir": "down"}
+  ],
+  "history": {"spx": 7046.57, "y10": 4.93, "btc": 46548},
+  "sections": [
+    {"title": "Markets & economy", "items": [
+      {"title": "Dow sheds 1,587 points; futures steady overnight",
+       "url": "https://mlq.ai/news/us-stock-futures-hold-flat-after-the-dows-1587-point-drop/",
+       "sentence": "Thursday's rout cost the Dow 1,587 points (3.1%) — its worst day since early November — with the S&P 500 down 2.9% and the Nasdaq 3%, yet by 6:15 AM ET S&P futures sat flat near 7,055, per MLQ.ai."},
+      {"title": "Sticky CPI, a blamed Fed, an empty calendar",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
+       "sentence": "Thursday's CPI showed inflation still sticky, Trump blamed the Fed for the selloff, and with no notable data or earnings due today the tape is left to judge itself, per Yahoo Finance."},
+      {"title": "Warsh signals the inflation fight isn't over",
+       "url": "https://www.investing.com/news/economy-news/tech-selloff-deepens-amid-ai-anxiety-treasuries-gain--whats-moving-markets-5081372",
+       "sentence": "After Wednesday's quarter-point move, the second hike this year, Chair Kevin Warsh hinted at more and suggested the Fed won't cut to rescue falling stocks — markets now price at least two more hikes next year, per Investing.com."},
+      {"title": "Oil drops 5% as the Iran premium deflates",
+       "url": "https://www.investing.com/news/economy-news/tech-selloff-deepens-amid-ai-anxiety-treasuries-gain--whats-moving-markets-5081372",
+       "sentence": "Brent fell 4.7% to $85.93 and WTI 5% to $77.85 on easing geopolitical risk around the Iran war and expectations of ample supply, per Investing.com."},
+      {"title": "Bitcoin: 62% below the peak",
+       "url": "https://www.cryptotimes.io/2026/12/08/bitcoin-price-at-47k-whats-next-for-btc-after-a-62-slide-from-its-peak/",
+       "sentence": "Now down more than 50% this year and 62% from its October 2025 peak of $126,198, bitcoin traded near $47,000 this week after touching $40,800 last week, per The Crypto Times."}
+    ]},
+    {"title": "Top headlines", "items": [
+      {"title": "Israel swears in Eisenkot; the Netanyahu era ends",
+       "url": "https://www.timesofisrael.com/liveblog-december-10-2026/",
+       "sentence": "Former army chief Gadi Eisenkot was sworn in Thursday at the head of a narrow coalition backed by Ra'am and part of UTJ, ending Benjamin Netanyahu's premiership, per the Times of Israel."},
+      {"title": "Government funding runs out at midnight tonight",
+       "url": "https://www.yahoo.com/news/politics/articles/divided-us-congress-lurches-toward-111139722.html",
+       "sentence": "The House passed a stopgap through March 19, but Senate Democrats are blocking the broader package, partly to limit Iran-war funding, setting up what would be the fourth shutdown since January 2025, per the AP."},
+      {"title": "House votes to rein in the Iran war",
+       "url": "https://www.investing.com/news/economy-news/tech-selloff-deepens-amid-ai-anxiety-treasuries-gain--whats-moving-markets-5081372",
+       "sentence": "The House narrowly backed a resolution to halt the war against Iran unless Congress authorizes it — the vote that helped knock the risk premium out of oil, per Investing.com."},
+      {"title": "Navi Pillay accepts the Nobel Peace Prize",
+       "url": "https://www.democracynow.org/2026/12/10/headlines",
+       "sentence": "The international jurist, who led the UN inquiry that found Israel committed genocide in Gaza, received the 2026 prize in Oslo, per Democracy Now."},
+      {"title": "Supreme Court weighs third-country deportations",
+       "url": "https://www.democracynow.org/2026/12/10/headlines",
+       "sentence": "Justices pressed the administration's solicitor general on deporting immigrants to countries they have no ties to, per Democracy Now."}
+    ]},
+    {"title": "Tech & AI", "items": [
+      {"title": "Nvidia warns of 'material' export-control fines",
+       "url": "https://www.investing.com/news/economy-news/tech-selloff-deepens-amid-ai-anxiety-treasuries-gain--whats-moving-markets-5081372",
+       "sentence": "Nvidia told investors it faces potentially material fines over possible US export-control breaches, and the shares have nearly erased their gains since Jensen Huang's reinstatement as CEO last month, per Investing.com."},
+      {"title": "Anthropic raises its own risk rating",
+       "url": "https://gurufocus.com/news/9252156/anthropic-raises-ai-risk-rating-criticizes-nvidia-and-meta-leaders-nvda-meta",
+       "sentence": "Anthropic moved its rating of catastrophic risk from automated AI research from low to uncertain, while CEO Dario Amodei chided Huang and Zuckerberg for underestimating AI's complexity, per GuruFocus."},
+      {"title": "Texas postpones 18 AI data-center projects",
+       "url": "https://www.investing.com/news/economy-news/tech-selloff-deepens-amid-ai-anxiety-treasuries-gain--whats-moving-markets-5081372",
+       "sentence": "The state's grid operator will postpone developments representing about 11 gigawatts of expected demand, Bloomberg reported, via Investing.com."},
+      {"title": "Broadcom's AI revenue triples to $22.3 billion",
+       "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/",
+       "sentence": "The chipmaker beat with $22.3 billion of AI revenue, up 245%, and guided next quarter to roughly $38.7 billion — evidence the buildout's demand is intact even as its financing is questioned, per StockAnalysis."},
+      {"title": "Nscale pauses its West Virginia campus",
+       "url": "https://finscans.com/news/2026/12/11/bitcoin-slips-below-47000-as-ai-financing-fears-hit-asian",
+       "sentence": "The data-center developer said it will gradually pause construction at its Monarch campus while it seeks financing — the announcement that set off this week's AI-funding scare, per FinScans."}
+    ]}
+  ]
+}
