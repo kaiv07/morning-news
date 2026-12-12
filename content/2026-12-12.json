@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-12",
+  "headline": "Kai, the week closed with a new Israeli government, a seven percent oil slide, and a Fed that isn't done.",
+  "subline": "Peace hopes on two fronts repriced crude, Friday's bounce still left the S&P down 3.16 percent for the week, and bitcoin is holding near $47,700.",
+  "asof": "Weekend edition · stocks, oil and yields are Friday's close, gold Friday's spot, bitcoin early Saturday · every figure links to a source below",
+  "strip": [
+    {"label": "S&P 500", "value": "7,066.17", "delta": "+0.28%", "dir": "up"},
+    {"label": "Nasdaq", "value": "23,587.96", "delta": "+1.09%", "dir": "up"},
+    {"label": "Dow", "value": "48,993.88", "delta": "−0.31%", "dir": "down"},
+    {"label": "10-yr yield", "value": "4.88%", "delta": "−0.05 pp", "dir": "down"},
+    {"label": "Gold (spot)", "value": "$3,726.70", "delta": "+1.2%", "dir": "up"},
+    {"label": "WTI crude", "value": "$77.20", "delta": "−5.75%", "dir": "down"},
+    {"label": "Bitcoin", "value": "$47,745", "delta": "+1.7%", "dir": "up"}
+  ],
+  "history": {"spx": 7066.17, "y10": 4.88, "btc": 47745},
+  "sections": [
+    {"title": "Markets & economy", "items": [
+      {"title": "Fed hikes to 4.00–4.25% and pencils in two more",
+       "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+       "sentence": "Wednesday's unanimous quarter-point hike came with projections of two more in 2027, and Thursday's CPI held at 3.7 percent year over year, per the Fed's statement and VistaP Global's weekly wrap."},
+      {"title": "Friday rebound, but the S&P loses 3.16% on week",
+       "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026",
+       "sentence": "A chip-led bounce lifted the Nasdaq 1.09 percent and the S&P 0.28 percent to 7,066.17 while the Dow slipped, recovering only part of Thursday's 1,600-point rout, per Portfolio Terminal and VistaP Global."},
+      {"title": "WTI settles at $77.20, lowest since August",
+       "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/",
+       "sentence": "Crude lost 5.75 percent Friday and 7.16 percent for the week as the House voted to restrict U.S. military involvement in Iran, Israel's new government raised de-escalation hopes, and U.S. crude stocks built by 2.4 million barrels, per EnergyNow citing WSJ data."},
+      {"title": "Gold firms to $3,726 as the dollar slips",
+       "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat",
+       "sentence": "Spot gold rose 1.2 percent Friday as the dollar eased off a 21-month high and sinking energy prices trimmed the case for further Fed hikes, per Kitco."},
+      {"title": "Bitcoin steadies near $47,700 after Friday's slide",
+       "url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
+       "sentence": "The coin fell nearly 5 percent to about $46,700 Friday before edging back overnight, pressured by the Fed's hike path and by Glassnode data showing 6.64 million BTC — roughly a third of supply — sitting on quantum-exposed public keys, per CoinDesk."}
+    ]},
+    {"title": "Top headlines", "items": [
+      {"title": "Blast at Serbian explosives factory injures about 700",
+       "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+       "sentence": "A huge explosion forced evacuations and caused fatalities — reports range from one confirmed death to several — with roughly 700 people injured, per NPR and ABC News Australia."},
+      {"title": "Shutdown averted: Senate passes three-month stopgap",
+       "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+       "sentence": "The Senate cleared the funding extension roughly three hours before Friday's midnight deadline and sent it to the president's desk, per NPR and the Daily Wire."},
+      {"title": "Ukraine peace framework takes shape in Europe",
+       "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+       "sentence": "Ukrainian, U.S. and European negotiators discussed further talks and security guarantees this week while Europe outlined a sanctions snapback mechanism for any deal, per Al Jazeera and the Kyiv Independent."},
+      {"title": "Judge lets Mangione's state murder trial proceed",
+       "url": "https://www.itv.com/news/2026-12-10/judge-rejects-double-jeopardy-in-mangiones-state-murder-case",
+       "sentence": "A New York judge on Thursday rejected Luigi Mangione's double-jeopardy claim, allowing the state case over the UnitedHealthcare CEO's killing to go forward, per ITV News."}
+    ]},
+    {"title": "Tech & AI", "items": [
+      {"title": "OpenAI readies GPT-6.3 Astra and a 'Persistent' mode",
+       "url": "https://testingcatalog.com/openai-preps-gpt-6-3-astra-with-persistent-reasoning-option",
+       "sentence": "Leaked Codex permission entries point to an imminent release, with reports of a Friday launch describing a persistent mode that can run a single request for more than a day, per Testing Catalog and AGI Hunt."},
+      {"title": "Anthropic delays pretraining, Amodei proposes speed limits",
+       "url": "https://letsdatascience.com/news/anthropic-delays-next-model-training-amodei-proposes-frontie-1f91dc33",
+       "sentence": "Anthropic pushed its next big training run to at least January while Dario Amodei proposes statutory mandates, including a 60-to-90-day waiting period before AI models help build their successors, per Let's Data Science."},
+      {"title": "Nvidia's 10-Q flags the AI build-out's financing strain",
+       "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/",
+       "sentence": "The delayed filing warns that funding constraints at neocloud providers could slow AI infrastructure growth, and data-center builder Nscale has paused construction at a West Virginia campus tied to Anthropic while it raises money, per VistaP Global."},
+      {"title": "42 attorneys general move to block Character.ai chat sale",
+       "url": "https://malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it",
+       "sentence": "The bankrupt chatbot firm has a buyer, and chat histories from some 21 million U.S. accounts could transfer with the sale unless the states' objection holds, per Malwarebytes and TechSpot."},
+      {"title": "Netflix reportedly lands 2030 and 2034 World Cup rights",
+       "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/",
+       "sentence": "VistaP Global's wrap says Netflix won exclusive U.S. rights for $3–4 billion in a blow to Fox, though trade outlets described the race as open just days earlier — pencil it in, don't ink it."}
+    ]}
+  ]
+}
