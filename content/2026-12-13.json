@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-13",
+  "headline": "Kai, the Fed went first — this week the ECB, the Bank of Japan and the Bank of England decide whether to follow.",
+  "subline": "Global rates are rising while oil falls, Oracle and Micron test the AI trade, and bitcoin is holding its bounce.",
+  "asof": "Weekend edition · stocks, gold and oil at Friday's close with Friday's moves · bitcoin live as of 6:38 AM ET Sunday · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500", "value": "7,066.17", "delta": "+0.28%", "dir": "up"},
+    {"label": "Nasdaq", "value": "23,587.96", "delta": "+1.09%", "dir": "up"},
+    {"label": "Dow", "value": "48,993.88", "delta": "−0.31%", "dir": "down"},
+    {"label": "10-yr Treasury", "value": "4.88%", "delta": "—", "dir": "down"},
+    {"label": "Gold", "value": "$3,727.10", "delta": "+1.22%", "dir": "up"},
+    {"label": "Brent crude", "value": "$84.77", "delta": "−6.00%", "dir": "down"},
+    {"label": "Bitcoin", "value": "$47,675", "delta": "+0.03%", "dir": "flat"}
+  ],
+  "history": {"spx": 7066.17, "y10": 4.88, "btc": 47675},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Three central banks decide rates this week",
+          "url": "https://tradingeconomics.com/articles/12112026162654.htm",
+          "sentence": "The ECB is expected to deliver its third hike of the year on Thursday, the Bank of Japan is seen raising to 1.5%, and the Bank of England, Riksbank and Norges Bank also meet, per Trading Economics."
+        },
+        {
+          "title": "Oracle, Micron and Nike headline the earnings week",
+          "url": "https://tickeron.com/trading-investing-101/q3-2026-earnings-preview-december-1418-2026--mu-orcl-acn-nke-len-ccl/",
+          "sentence": "Micron, Oracle, Accenture, Nike, Lennar and Carnival all report this week — a read on AI capex and the consumer in one slate, per Tickeron."
+        },
+        {
+          "title": "Retail sales lead a heavy US data slate",
+          "url": "https://tradingeconomics.com/articles/12112026162654.htm",
+          "sentence": "November retail sales are expected flat after October's 0.2% rise, with PPI seen down 0.1% and industrial production up 0.1%, per Trading Economics."
+        },
+        {
+          "title": "The week's reset: a Fed hike, a 3% slide",
+          "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/",
+          "sentence": "The S&P 500 lost 3.2% last week as the Fed's quarter-point hike to 4.00–4.25% met a five-month-high 2.9% core CPI, though Friday's 1.09% Nasdaq bounce steadied the close, per Eurasia Business News."
+        },
+        {
+          "title": "Bitcoin holds its bounce near $47,675",
+          "url": "https://aroundprague.cz/en/news/us/why-is-bitcoin-up-today-price-jumps-5-35-to-48-131-as-it-recovers-part-of-its",
+          "sentence": "Bitcoin sat near $47,675 at CoinDesk's Sunday-morning print, still down about 47% in 2026 and more than 60% below its October 2025 peak after the December 5 slide to roughly $41,000 — its lowest since January 2024, per Around Prague's market report."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Kagan freezes ruling restoring Venezuelan protections",
+          "url": "https://www.thestar.com.my/news/world/2026/12/12/supreme-court-maintains-trump-decision-to-end-venezuelan-deportation-protections-for-now",
+          "sentence": "Justice Kagan's administrative stay keeps Temporary Protected Status ended for about 600,000 Venezuelans while the Supreme Court weighs the case, with responses due December 18, Reuters reports."
+        },
+        {
+          "title": "Russian strike on Zaporizhzhia bus kills 20",
+          "url": "https://www.itv.com/news/2026-12-11/russian-strike-on-a-bus-in-southeastern-ukraine-kills-20",
+          "sentence": "A Russian strike hit a city bus in southeastern Ukraine on Friday, killing 20 people, per ITV News."
+        },
+        {
+          "title": "Stopgap signed: government funded through March 19",
+          "url": "https://monitor-the-situation.com/brief/2026-12-12",
+          "sentence": "Trump signed the stopgap keeping most federal agencies funded through March 19, averting a shutdown, per Monitor's December 12 daily brief."
+        },
+        {
+          "title": "Eisenkot's fragile coalition has oil pricing in peace",
+          "url": "https://finance.yahoo.com/energy/articles/oil-falls-us-house-vote-021031005.html",
+          "sentence": "Former army chief Gadi Eisenkot now leads a fragile minority government that may step back from strikes on Iran — analysts told Reuters that markets are pricing the possibility of peace, not peace itself."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "OpenAI ships GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "sentence": "OpenAI's new flagship shipped Friday with native audio and video understanding and a persistent mode that can work one task for more than 24 hours, per OpenAI's announcement."
+        },
+        {
+          "title": "Huang's apology fails to calm Congress",
+          "url": "https://www.itv.com/news/2026-12-10/jensen-huangs-apology-has-not-calmed-bipartisan-anger-in-congress",
+          "sentence": "In a third Capitol Hill appearance, Nvidia's CEO called his security lapses 'mistakes' and pitched an end-to-end compliance model that keeps ownership of exported systems, but lawmakers in both parties stayed angry, per AP reporting carried by ITV News."
+        },
+        {
+          "title": "Nscale pauses Anthropic's West Virginia campus",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "sentence": "Construction of the Monarch campus carrying Anthropic's data-center lease is paused while financing comes together — one more sign capital is tightening around the AI build-out, per TechCrunch."
+        },
+        {
+          "title": "Black Forest Labs buys mimic robotics",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-12-2026-gpt-63-astra-ships-anthropic-slows-the-frontier-nvidia-keeps-5he6",
+          "sentence": "The image-model lab bought Zurich's mimic robotics in a nine-figure deal described as Europe's largest robotics-startup acquisition, forming a new robotics division, per Dev Community's AI digest."
+        },
+        {
+          "title": "Broadcom lifts 2027 AI target to $125 billion",
+          "url": "https://thenextweb.com/news/broadcom-ai-chip-target-125bn-lease-guarantees-50bn",
+          "sentence": "Broadcom raised its fiscal-2027 AI chip target to $125 billion from $115 billion — a bet that hyperscaler spending holds through the financing squeeze, per TNW."
+        }
+      ]
+    }
+  ]
+}
