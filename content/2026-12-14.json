@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-14",
+  "headline": "Kai, futures are climbing out of last week's hole — and Oracle opens the AI trade's defense after tonight's close.",
+  "subline": "The Fed's hike still sets the tone: PPI and retail sales land midweek, Micron follows Thursday, and bitcoin is churning near $47,000.",
+  "asof": "Pre-market · index values are futures · as of ~4 AM ET Monday · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500 fut", "value": "7,109.75", "delta": "+0.58%", "dir": "up"},
+    {"label": "Nasdaq 100 fut", "value": "26,429", "delta": "+0.40%", "dir": "up"},
+    {"label": "Dow fut", "value": "49,765", "delta": "+0.67%", "dir": "up"},
+    {"label": "10-yr Treasury", "value": "4.88%", "delta": "−0.05", "dir": "down"},
+    {"label": "Gold", "value": "$3,714.40", "delta": "−0.78%", "dir": "down"},
+    {"label": "WTI crude", "value": "$77.93", "delta": "+0.95%", "dir": "up"},
+    {"label": "Bitcoin", "value": "$46,814", "delta": "−2.86%", "dir": "down"}
+  ],
+  "history": {"spx": 7066.17, "y10": 4.88, "btc": 46814},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Stock futures climb after a losing week",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html",
+          "sentence": "S&P 500 futures rose 0.6% early Monday with Dow and Nasdaq futures also green, a tentative rebound for an AI trade that left all three averages with weekly losses, per Yahoo Finance's live coverage."
+        },
+        {
+          "title": "Oracle reports tonight; Micron follows Thursday",
+          "url": "https://www.fxstreet.com/news/dow-jones-futures-gain-as-traders-eye-ai-earnings-us-data-202612140910",
+          "sentence": "FXStreet says traders will read earnings from Oracle, due after tonight's close, and from Micron on Thursday as a gauge of the AI trade's health."
+        },
+        {
+          "title": "PPI, retail sales, Lutnick and triple witching ahead",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html",
+          "sentence": "Fresh wholesale-inflation data and November retail sales headline the calendar, Commerce Secretary Lutnick testifies on chip export controls Thursday, and Friday closes with the quarterly triple-witching options expiration, per Yahoo Finance."
+        },
+        {
+          "title": "WTI steadies near $78 after Friday's 6% plunge",
+          "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/",
+          "sentence": "Crude is up about 1% this morning after Friday's near-6% slide to $77.01 — the lowest since early August — on the House war-powers vote on Iran, heavier Hormuz tanker traffic and demand worries, per Vistap Global's weekly summary."
+        },
+        {
+          "title": "Bitcoin fades back toward $46,800",
+          "url": "https://univest.in/blogs/bitcoin-price-today-14-december-2026-btc-holds-above-47000-fed-hike-liquidations-can-crypto-recover",
+          "sentence": "Monday prints range from roughly $46,800 on Yahoo Finance's board to $47,500 at Univest, which pegs the drag on the Fed's hike to 4.00–4.25% and about $55 million in weekend futures liquidations, leaving the coin roughly 62% below its October 2025 peak near $126,000."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Trump invites Israel's new PM Eisenkot to Washington",
+          "url": "https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit",
+          "sentence": "Trump phoned Gadi Eisenkot and invited him to the White House, moving quickly to reset ties with the government that replaced Netanyahu's, per Axios."
+        },
+        {
+          "title": "Maryland declares an emergency; AI attacks hit 17 states",
+          "url": "https://wjla.com/news/local/maryland-among-at-least-17-states-hit-by-ai-attacks-on-unemployment-systems-ap-says",
+          "sentence": "Maryland became the first state to declare an emergency over the cyberattack wave, which the AP says has hit unemployment systems in at least 17 states and knocked at least seven portals offline."
+        },
+        {
+          "title": "Milwaukee mosque attack kills one; bystander stops gunman",
+          "url": "https://urbanmilwaukee.com/pressrelease/one-killed-in-shooting-at-milwaukee-islamic-center-armed-bystander-stops-gunman/",
+          "sentence": "Milwaukee police say a gunman killed one person in a targeted attack at the Islamic Dawah Center on Friday before an armed bystander stopped him, per the department's release carried by Urban Milwaukee."
+        },
+        {
+          "title": "Federal hemp-THC ban starts clearing the shelves",
+          "url": "https://www.yahoo.com/news/us/articles/catching-eye-news-roundup-dec-080043627.html",
+          "sentence": "A new federal ban on hemp-derived THC has taken effect, and craft brewers are already pulling THC seltzers and sodas and rethinking production plans, per Spectrum News reporting collected in Yahoo's roundup."
+        },
+        {
+          "title": "Jeremiah Smith wins Ohio State's eighth Heisman",
+          "url": "https://www.yahoo.com/news/us/articles/catching-eye-news-roundup-dec-080043627.html",
+          "sentence": "The Ohio State receiver claimed the Buckeyes' eighth Heisman Trophy on December 12, per The Columbus Dispatch via Yahoo's news roundup."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "WSJ: OpenAI missed its product-revenue goal by 42%",
+          "url": "https://www.genaibrief.com/ai-news/weekly/2026-w50/",
+          "sentence": "The Journal's report landed the same week GPT-6.3 Astra shipped, with TechCrunch and The Decoder adding that November revenue targets were missed as growth slows, per GenAI Brief's weekly tally."
+        },
+        {
+          "title": "Time names Dario Amodei 2026 Person of the Year",
+          "url": "https://thenextweb.com/news/dario-amodei-time-person-of-the-year-2026",
+          "sentence": "Time gave the title to Anthropic's chief executive in the same week his company delayed its next frontier training run, per The Next Web."
+        },
+        {
+          "title": "Anthropic's cryptography limits draw an academic letter",
+          "url": "https://www.genaibrief.com/ai-news/weekly/2026-w50/",
+          "sentence": "Anthropic barred Claude from research into breaking widely used cryptography, and more than 200 academics answered with an open letter criticizing the limits, per GenAI Brief's weekly roundup."
+        },
+        {
+          "title": "Hawley files a data-center moratorium bill",
+          "url": "https://www.genaibrief.com/ai-news/weekly/2026-w50/",
+          "sentence": "Senator Hawley introduced a data-center moratorium bill and a Missouri senator proposed a one-year version, adding political friction to an AI build-out already squeezed by financing, per GenAI Brief."
+        }
+      ]
+    }
+  ]
+}
