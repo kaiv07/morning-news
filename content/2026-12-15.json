@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-15",
+  "headline": "Kai, the first inflation print since the Fed's hike lands at 8:30 — until then, Oracle's beat is carrying the tape.",
+  "subline": "PPI is seen cooling to 5.8%, bitcoin broke below $45,000 overnight, and Anthropic's 303-million-share lockup expires today.",
+  "asof": "Pre-market · index values are futures · as of ~6:30 AM ET · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500 fut", "value": "7,084.75", "delta": "+0.43%", "dir": "up"},
+    {"label": "Nasdaq 100 fut", "value": "26,380", "delta": "+0.45%", "dir": "up"},
+    {"label": "Dow fut", "value": "49,136", "delta": "+0.37%", "dir": "up"},
+    {"label": "10-yr Treasury", "value": "4.86%", "delta": "−0.02", "dir": "down"},
+    {"label": "Gold", "value": "$3,720.50", "delta": "+0.84%", "dir": "up"},
+    {"label": "WTI crude", "value": "$76.92", "delta": "−0.77%", "dir": "down"},
+    {"label": "Bitcoin", "value": "$45,309", "delta": "−2.66%", "dir": "down"}
+  ],
+  "history": {"spx": 6984.58, "y10": 4.86, "btc": 45309},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "PPI at 8:30 tests the Fed's hike",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
+          "sentence": "November wholesale inflation lands at 8:30 a.m. ET alongside the Empire State survey, with the annual PPI rate expected to ease to 5.8% from October's 6.5%, per Yahoo Finance's live coverage."
+        },
+        {
+          "title": "Oracle beats, but the backlog shrank",
+          "url": "https://mlq.ai/news/us-futures-rise-04-as-oracle-gains-and-anthropics-lockup-ends/",
+          "sentence": "Oracle's cloud revenue more than doubled and total revenue rose 38% to $22.1 billion, yet remaining performance obligations slipped to $638 billion from $664 billion, leaving the stock up a modest 1.5% pre-market, per mlq.ai."
+        },
+        {
+          "title": "Fed dots point to more hikes in 2027",
+          "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
+          "sentence": "Kiplinger's meeting coverage has the Warsh Fed at 4.00–4.25% after the December 9 quarter-point hike, with the median projection penciling in at least two more increases for 2027 before any cuts."
+        },
+        {
+          "title": "Bitcoin breaks $45,000, lowest in two years",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
+          "sentence": "Bitcoin traded below $45,000 overnight for the first time in more than two years and is down over 20% just since December 2, a slide Yahoo Finance pins partly on a more hawkish Fed, with mlq.ai marking the price near $45,300 this morning."
+        },
+        {
+          "title": "India signs interim trade deal at the G20",
+          "url": "https://usnewsamerica.com/the-morning-briefing-tuesday-december-15-2026/",
+          "sentence": "The interim agreement signed at the Doral G20 has India buying $500 billion of U.S. goods over five years against a 17% baseline tariff, with about 1,850 product lines duty-free, per Reuters reporting carried in US News America's briefing."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Trump hosts Xi tonight as truce clock runs",
+          "url": "https://usnewsamerica.com/the-morning-briefing-tuesday-december-15-2026/",
+          "sentence": "Trump and Xi Jinping sit down to a 5:30 p.m. dinner tonight, their fourth meeting this year, and a senior U.S. official tells US News America's briefing that no extension of the January 10 trade-truce deadline is expected to be announced."
+        },
+        {
+          "title": "LNG tanker struck near the Strait of Hormuz",
+          "url": "https://usnewsamerica.com/the-morning-briefing-tuesday-december-15-2026/",
+          "sentence": "An unidentified projectile set fire to the engine room of the Qatari LNG carrier Al Kharsaah near Khasab, Oman, and Iran's Revolutionary Guards now count five tankers hitting naval mines since Sunday — a tally Washington disputes, per US News America."
+        },
+        {
+          "title": "Gansu earthquake kills 62, damages 6,400 homes",
+          "url": "https://usnewsamerica.com/the-morning-briefing-tuesday-december-15-2026/",
+          "sentence": "Monday's magnitude-5.8 quake in Huining County has killed 62 people and injured more than 120, with Xinhua counting nearly 6,400 damaged homes as search-and-rescue work winds down, per US News America's briefing."
+        },
+        {
+          "title": "Russia and Ukraine confirm a Christmas ceasefire",
+          "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+          "sentence": "Both countries confirmed a pause in fighting from December 24 to 26 on top of the New Year and Orthodox Christmas truces already agreed, per US News America, after Al Jazeera reported the Trump-brokered holiday framework on Friday."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "Anthropic's first IPO lockup expires today",
+          "url": "https://mlq.ai/news/us-futures-rise-04-as-oracle-gains-and-anthropics-lockup-ends/",
+          "sentence": "Up to 303 million Anthropic shares become eligible for sale today as the first post-IPO lockup ends, with the same amount unlocking January 5 and the stock joining the Nasdaq-100 on December 21, per mlq.ai."
+        },
+        {
+          "title": "OpenAI ships GPT-6.3 Astra for marathon tasks",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/",
+          "sentence": "The new reasoning model carries a persistent mode that can work toward a goal for hours in Codex and the API, a 1.05-million-token context window, and pricing of $8 per million input tokens, per The Neuron's digest."
+        },
+        {
+          "title": "OpenAI posts proposed proofs of famous conjectures",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/",
+          "sentence": "OpenAI released 12 manuscripts claiming proofs of open problems including the extended Riemann hypothesis, whose formal proof Waterloo's Michael Rubinstein has independently checked, The Neuron reports."
+        },
+        {
+          "title": "Google launches a Gemini agent for errands",
+          "url": "https://aienews.org/digest/week/",
+          "sentence": "Google rolled out a Gemini assistant and agent aimed at handling email and everyday errands alongside a Gemini Live upgrade, a move Bloomberg frames as a direct answer to Meta and OpenAI, per AI News's weekly digest."
+        },
+        {
+          "title": "White House orders AI sweep of federal systems",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/",
+          "sentence": "A December 11 presidential memorandum directs civilian agencies to use AI to hunt for weaknesses in government networks — 30 days to inventory internet-facing systems, 90 to assess risk — after the cyberattacks that disrupted services in 17 states, per The Neuron."
+        }
+      ]
+    }
+  ]
+}
