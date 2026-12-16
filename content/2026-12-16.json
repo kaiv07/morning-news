@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-16",
+  "headline": "Kai, Tuesday's selloff took the Dow's whole year with it — this morning's bounce rests on a flat retail sales print at 8:30.",
+  "subline": "Futures point up roughly half a percent, the 10-year holds near 4.84% after Williams floated more tightening, and bitcoin sits near $43,800 — about 42% below its October close.",
+  "asof": "Pre-market · index values are futures · snapshot ~4:40 AM ET, built 6:55 AM ET · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500 fut", "value": "7,013.25", "delta": "+0.77%", "dir": "up"},
+    {"label": "Nasdaq 100 fut", "value": "26,319", "delta": "+1.16%", "dir": "up"},
+    {"label": "Dow fut", "value": "48,341", "delta": "+0.41%", "dir": "up"},
+    {"label": "10-yr Treasury", "value": "4.84%", "delta": "−0.02", "dir": "down"},
+    {"label": "Gold", "value": "$3,675.50", "delta": "−1.67%", "dir": "down"},
+    {"label": "WTI crude", "value": "$76.23", "delta": "+0.20%", "dir": "up"},
+    {"label": "Bitcoin", "value": "$43,805", "delta": "−2.41%", "dir": "down"}
+  ],
+  "history": {"spx": 6893.46, "y10": 4.84, "btc": 43805},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Retail sales at 8:30 test the bounce",
+          "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales",
+          "sentence": "November retail sales land at 8:30 a.m. ET per TipRanks, with Yahoo Finance's consensus near 0.0% against October's +0.2% and industrial production plus PMIs behind it."
+        },
+        {
+          "title": "Williams' 'much too high' erased the Dow's year",
+          "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026",
+          "sentence": "All 11 S&P sectors fell Tuesday — the Dow lost 786 points to 47,713.51 — after New York Fed chief John Williams said inflation is 'much too high' and further tightening will likely be appropriate, per The Company Chronicle."
+        },
+        {
+          "title": "Nvidia steadies after Trump backs Huang",
+          "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales",
+          "sentence": "The stock rose 1.53% pre-market once Trump said 'I don't bet on the wrong horse,' per TipRanks, after Tuesday's 3.56% slide to $119.22 on export-control scrutiny, with Micron and AMD higher alongside it."
+        },
+        {
+          "title": "Oil lifts off four-month lows",
+          "url": "https://mlq.ai/news/us-futures-rise-05-as-nvidia-steadies-gold-falls-14-on-a-firm-dollar/",
+          "sentence": "Brent rose 1.26% to $84.22 and WTI 1.14% to $76.95 after Brent settled Tuesday at $83.17, per mlq.ai, which pins gold's 1.37% slide to $3,654.76 on a dollar index pushing 21-month highs."
+        },
+        {
+          "title": "Bitcoin's December: down 24% and counting",
+          "url": "https://www.tradingview.com/news/newsbtc:08a142234094b:0-bitcoin-price-drops-below-45k-binance-sees-14-600-btc-in-loss-linked-inflows/",
+          "sentence": "Bitcoin closed Tuesday at $44,234 — off 12.3% in six days and roughly 42% below its October close — while loss-linked inflows to Binance ran about 14,600 BTC in a day, per NewsBTC via TradingView."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Doral G20 closes on trade, not breakthroughs",
+          "url": "https://www.ajot.com/news/trump-opens-g20-florida-summit-with-trade-push-tensions-over-ukraine",
+          "sentence": "The two-day summit at Trump's Doral club closed around Tuesday's Trump–Xi dinner — their fourth meeting this year — with a Vietnam trade deal signed and an extension of the 20% US–China tariff truce expected, per Reuters via AJOT."
+        },
+        {
+          "title": "Brazil, Canada, Mexico sketch a counter-bloc",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html",
+          "sentence": "Bloomberg reporting carried in Yahoo Finance's morning blog says the three countries plan a group to counter Trump's influence in the Americas."
+        },
+        {
+          "title": "AI-assisted hacks reached about 80 US agencies",
+          "url": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/",
+          "sentence": "A Reuters investigation found AI-assisted attacks hit roughly 80 government organizations — NASA, the Energy Department and the Patent Office among them — through a Microsoft IIS flaw, per Tech Startups' recap, with the extent of data theft still unclear."
+        },
+        {
+          "title": "Supreme Court leaves Ten Commandments laws standing",
+          "url": "https://thedailyrecord.com/2026/12/14/supreme-court-ten-commandments-texas-louisiana-schools/",
+          "sentence": "The justices on Monday declined to hear challenges to Texas and Louisiana laws requiring classroom displays, leaving rulings that allow them intact, per The Daily Record."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "OpenAI's Beal's conjecture proof holds up",
+          "url": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/",
+          "sentence": "A day after OpenAI's proof release, the claim on Andrew Beal's $1 million number-theory problem is surviving scrutiny — MIT's Andrew Sutherland reports independent computational checks pass, with formal peer review still ahead, per Tech Startups."
+        },
+        {
+          "title": "Bloomberg: Anthropic leads the AI rebound",
+          "url": "https://bloomberg.com/news/articles/2026-12-16/anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease",
+          "sentence": "Bloomberg's Wednesday-morning headline credits new-model buzz and easing chip-demand fears for an Anthropic-led rebound in AI names."
+        },
+        {
+          "title": "Meta's $299 Muse Charm goes on sale",
+          "url": "https://mobileworldlive.com/devices/meta-prices-muse-charm-at-299-with-a-year-of-5g",
+          "sentence": "Meta opened US orders for the Muse Charm at $299 with a year of 5G service included, per Mobile World Live."
+        },
+        {
+          "title": "Jack Clark: the singularity already started",
+          "url": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/",
+          "sentence": "Anthropic co-founder Jack Clark told a London audience the company believes the early stages of the singularity began in summer 2026, per BBC remarks recounted by Tech Startups."
+        },
+        {
+          "title": "OpenAI's Skydive drives the Mac by voice",
+          "url": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/",
+          "sentence": "The ChatGPT feature clicks, types and switches apps on command, runs 17 times faster than OpenAI's previous computer-use tool, and is rolling out to Pro and Business Premium users, per Tech Startups."
+        }
+      ]
+    }
+  ]
+}
