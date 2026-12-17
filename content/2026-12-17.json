@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-17",
+  "headline": "Kai, the rebound sits for exams today — the BoE and ECB rule on rates this morning, and Micron grades the AI trade after the close.",
+  "subline": "Futures extend Wednesday's chip-led bounce with the Nasdaq out front, the 10-year holds near 4.89% a week after the Fed hiked, and bitcoin is back near $44,900 after Monday's washout.",
+  "asof": "Pre-market · index values are futures · snapshot ~4:20 AM ET, built ~7:00 AM ET · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500 fut", "value": "7,100.75", "delta": "+0.97%", "dir": "up"},
+    {"label": "Nasdaq fut", "value": "26,932", "delta": "+1.55%", "dir": "up"},
+    {"label": "Dow fut", "value": "48,536", "delta": "+0.45%", "dir": "up"},
+    {"label": "10-yr Treasury", "value": "4.89%", "delta": "+0.06", "dir": "up"},
+    {"label": "Gold", "value": "$3,694.40", "delta": "+1.53%", "dir": "up"},
+    {"label": "WTI crude", "value": "$79.49", "delta": "+1.99%", "dir": "up"},
+    {"label": "Bitcoin", "value": "$44,889", "delta": "+2.57%", "dir": "up"}
+  ],
+  "history": {"spx": 6974.08, "y10": 4.89, "btc": 44889},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Micron tonight is the AI trade's report card",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+          "sentence": "Accenture, Nike, Cintas, General Mills and CarMax all report today per Yahoo Finance, with Micron after the bell carrying the question Wednesday's rally assumed away — whether AI spending is holding up."
+        },
+        {
+          "title": "Three central banks decide within 36 hours",
+          "url": "https://www.forex.com/ie/news-and-analysis/stock-market-today-17-december-2026-chips-rebound-rate-day/",
+          "sentence": "FOREX.com expects the Bank of England to lift Bank Rate to 4.25% and the ECB its deposit rate to 2.75% this morning, with the Bank of Japan seen moving to 1.50% on Friday — all trailing the Fed's December 9 rise to 4.00–4.25%."
+        },
+        {
+          "title": "Bitcoin claws back toward $45,000",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/why-bitcoin-below-45-000-051000893.html",
+          "sentence": "It trades near $44,889 pre-market, up 2.6% on Yahoo Finance's board, after Monday's drop through $45,000 came with roughly $646 million in liquidations against a firmer dollar and higher rates — early December's low sat near $41,000."
+        },
+        {
+          "title": "Tanker attacks put a bid back under crude",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+          "sentence": "WTI trades near $79.49, up about 2% per Yahoo Finance, which ties the move to fresh attacks on tankers in the Middle East after oil's roughly 2% slide on Monday noted by FOREX.com."
+        },
+        {
+          "title": "Claims, housing starts and Philly Fed before the bell",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+          "sentence": "Initial jobless claims, housing starts — seen down 3.7% on the month — building permits, import prices and two regional Fed manufacturing surveys all land this morning, per Yahoo Finance."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Trump vetoes second Epstein files bill",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+          "sentence": "He rejected the bill forcing broader release of Justice Department records on Epstein, per NPR, which reports lawmakers are already moving toward an override vote."
+        },
+        {
+          "title": "Russia and Ukraine begin war's largest prisoner swap",
+          "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war",
+          "sentence": "Each side freed 500 prisoners in the opening stage of the exchange, per Al Jazeera, with further rounds expected through the week."
+        },
+        {
+          "title": "Lutnick faces the Senate over Nvidia chips",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+          "sentence": "The Commerce secretary testifies before Senate Banking today over his alleged role in letting Nvidia chips reach China, per Yahoo Finance, which reports his job could be on the line."
+        },
+        {
+          "title": "Supreme Court takes up Trump's Carroll judgment",
+          "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-17th-060032116.html",
+          "sentence": "The justices agreed to review the $83 million E. Jean Carroll verdict against the president, per Yahoo News' morning bulletin."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "Anthropic talks to fund $17 billion of Nvidia chips",
+          "url": "https://www.goodreturns.in/news/us-stock-market-nasdaq-futures-jump-3-s-p-500-up-1-5-can-dow-jones-recover-2026-losses-wall-street-1554639.html",
+          "sentence": "Reports that Anthropic is negotiating to raise about $17 billion for Nvidia hardware helped drive Wednesday's chip surge — Nvidia rose 3.4%, Micron 7.9% and AMD 9.3%, per Goodreturns."
+        },
+        {
+          "title": "Apple and Micron sign $8.5 billion memory deal",
+          "url": "https://www.forex.com/ie/news-and-analysis/stock-market-today-17-december-2026-chips-rebound-rate-day/",
+          "sentence": "Micron will make LPDDR5X memory for Apple at its Manassas, Virginia plant from 2028 under roughly $8.5 billion in commitments, per FOREX.com."
+        },
+        {
+          "title": "Nvidia reportedly pauses some approved China shipments",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
+          "sentence": "The company suspended shipments of certain US-permitted AI chips to China, with neither reason nor duration established, per The Neuron's Wednesday digest."
+        },
+        {
+          "title": "Pentagon seeks about $50 billion for AI computing",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
+          "sentence": "The request spans classified infrastructure and commercial AI access, per Washington Post reporting carried in The Neuron's digest."
+        },
+        {
+          "title": "Google puts free agentic Gemini on the Mac",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
+          "sentence": "Gemini for Mac computer use is rolling out free to eligible personal accounts in the US, India, Japan and Korea, while the new Lyria 4 generates and edits music from your own recordings, per The Neuron."
+        }
+      ]
+    }
+  ]
+}
