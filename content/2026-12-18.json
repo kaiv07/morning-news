@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-18",
+  "headline": "Kai, Micron beat and got sold anyway — now Thursday's 3.2% rally has to carry a record $9 trillion options expiry.",
+  "subline": "Futures are easing off the year's third-best session, the Bank of Japan hiked to a 31-year high, and the Epstein files bill became law over a veto.",
+  "asof": "Pre-market · index values are futures · snapshot ~4:15 AM ET, built ~6:45 AM ET · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500 fut", "value": "7,232.50", "delta": "−0.39%", "dir": "down"},
+    {"label": "Nasdaq fut", "value": "27,493", "delta": "−0.63%", "dir": "down"},
+    {"label": "Dow fut", "value": "49,303", "delta": "−0.13%", "dir": "down"},
+    {"label": "10-yr yield", "value": "4.97%", "delta": "+7 bp", "dir": "up"},
+    {"label": "Gold", "value": "$3,673", "delta": "−1.65%", "dir": "down"},
+    {"label": "WTI crude", "value": "$79.99", "delta": "−1.14%", "dir": "down"},
+    {"label": "Bitcoin", "value": "$44,533", "delta": "−0.84%", "dir": "down"}
+  ],
+  "history": {"spx": 7196.60, "y10": 4.97, "btc": 44533},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Chips drive the year's third-best session",
+          "url": "https://www.stl.news/stock-market-closing-report-december-17-2026/",
+          "sentence": "The S&P 500 closed Thursday at 7,196.60, up 3.19%, with the Dow up 1,057 points and Nvidia up about 12%, per STL.News."
+        },
+        {
+          "title": "Micron beats, falls more than 5% anyway",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
+          "sentence": "Revenue grew 360% year over year, but the stock sold off after hours on stretched expectations and index futures followed it lower, per Yahoo Finance's live blog."
+        },
+        {
+          "title": "A record $9 trillion triple witching lands today",
+          "url": "https://invezz.com/news/2026/12/18/wall-street-today-9-trillion-options-expiry-december-18-2026/",
+          "sentence": "Options on more than $9 trillion of securities expire today, per Invezz, which also flags Michigan's final December consumer sentiment reading at 10 AM ET."
+        },
+        {
+          "title": "Bank of Japan hikes to a 31-year high",
+          "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/",
+          "sentence": "The BOJ lifted its benchmark rate to 1.5% overnight as inflation picks up, its highest setting in 31 years, per Stock Analysis."
+        },
+        {
+          "title": "Bitcoin breaks $45,000, 64% below the peak",
+          "url": "https://www.digitaltoday.co.kr/en/view/139820/bitcoin-slides-64-percent-from-2025-peak-as-45000-level-breaks",
+          "sentence": "Bitcoin trades near $44,533 this morning after the $45,000 level broke this week, leaving it 64% below its 2025 peak, per Digital Today."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Epstein files bill becomes law over Trump's veto",
+          "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+          "sentence": "Congress overrode the veto, and the Justice Department says it plans a legal challenge, per CNBC."
+        },
+        {
+          "title": "Iran steps up tanker attacks in Hormuz",
+          "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
+          "sentence": "At least six tankers have been hit near the strait as the IRGC announces a 'new phase' of control over the waterway, per Euronews."
+        },
+        {
+          "title": "Philippine Senate removes Vice President Sara Duterte",
+          "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
+          "sentence": "Senators convicted her over unexplained wealth, removing her from office and barring her from holding office again, per PBS NewsHour."
+        },
+        {
+          "title": "Burnham moves to abolish the House of Lords",
+          "url": "https://www.nbcnews.com/world/united-kingdom/britain-abolish-house-lords-andy-burnham-parliament-10-year-vision-rcna615128",
+          "sentence": "The UK prime minister's plan for an elected senate drew a rare public intervention from King Charles, per NBC News."
+        },
+        {
+          "title": "Gaza winter storms kill at least 18",
+          "url": "https://www.middleeastmonitor.com/20261217-gaza-storms-kill-at-least-18-palestinians-affect-over-500000-displaced-people-officials",
+          "sentence": "Officials say flooding from successive storms has affected more than 500,000 displaced people living in tents, per Middle East Monitor."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "Four states sue to pause high-risk AI",
+          "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+          "sentence": "New Mexico and three other states are asking a court to halt development of the riskiest frontier models at Anthropic, OpenAI, Meta and others, per CNBC."
+        },
+        {
+          "title": "Google gates its new cyber-defense model",
+          "url": "https://www.technology.org/2026/12/17/google-gemini-titanium-cybersecurity-model-fairwind-beacon/",
+          "sentence": "Gemini Titanium, limited to approved defenders, found 140 previously unknown Chromium vulnerabilities in testing, per Technology.org."
+        },
+        {
+          "title": "Google pays a record $1 billion over children's privacy",
+          "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/",
+          "sentence": "The FTC settlement is the largest in COPPA history and hands schools and parents an off switch for AI features in Search, per Fortune."
+        },
+        {
+          "title": "Anthropic joins the Nasdaq 100 on Monday",
+          "url": "https://invezz.com/news/2026/12/18/wall-street-today-9-trillion-options-expiry-december-18-2026/",
+          "sentence": "The AI lab replaces CoreWeave in the index while Cheniere Energy and Roivant join the S&P 500, per Invezz."
+        },
+        {
+          "title": "Physical Intelligence stretches robot tasks to seven minutes",
+          "url": "https://aienews.org/digest/2026-12-17/",
+          "sentence": "The π1 model handles tasks of nearly seven minutes, up from 39 seconds, alongside a reported $1.5 billion raise at a $20.6 billion valuation, per AI News."
+        }
+      ]
+    }
+  ]
+}
