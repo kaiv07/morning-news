@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-19",
+  "headline": "Kai, a $17 billion Nvidia–Anthropic chip deal reignited the AI trade and drove Wall Street's biggest two-day gain since April 2025.",
+  "subline": "Stocks closed out the week higher, the 10-year yield is stuck near 4.98% as rate-cut bets fade, and bitcoin — still near the low end of its 52-week range — bounced back toward $47,000 overnight.",
+  "asof": "Markets closed for the weekend · stocks, yields and commodities are Friday's close (Dec 18); bitcoin as of ~2 AM ET Saturday · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500", "value": "7,301.33", "delta": "+1.46%", "dir": "up"},
+    {"label": "Nasdaq", "value": "24,888.18", "delta": "+1.92%", "dir": "up"},
+    {"label": "Dow", "value": "49,574.63", "delta": "+1.23%", "dir": "up"},
+    {"label": "10-yr yield", "value": "4.98%", "delta": "+1 bp", "dir": "up"},
+    {"label": "Gold", "value": "$3,669", "delta": "−1.8%", "dir": "down"},
+    {"label": "WTI crude", "value": "$80.98", "delta": "−0.7%", "dir": "down"},
+    {"label": "Bitcoin", "value": "$47,024", "delta": "+4.89%", "dir": "up"}
+  ],
+  "history": {"spx": 7301.33, "y10": 4.98, "btc": 47024},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Chips drive a second day of gains",
+          "url": "https://aroundprague.cz/en/news/us/why-the-stock-market-rose-today-dow-jumps-601-points-s-p-500-gains-1-5-as-the",
+          "sentence": "The S&P 500 closed Friday at 7,301.33 (+1.46%) and the Dow at 49,574.63 (+1.23%), extending Wall Street's biggest two-day gain since April 2025 after Nvidia jumped nearly 12% on its Anthropic chip deal, per a TradingNEWS market wrap."
+        },
+        {
+          "title": "Anthropic bets $17 billion on Nvidia",
+          "url": "https://news.bgov.com/delaware-brief/anthropic-seeks-17-billion-debt-deal-to-buy-nvidia-chips-1",
+          "sentence": "Anthropic is in talks to raise about $17 billion in debt to buy Nvidia chips, the financing deal that revived this week's AI trade, per Bloomberg."
+        },
+        {
+          "title": "Micron's record quarter gets sold",
+          "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
+          "sentence": "Micron reported record revenue, up 366% to $63.6 billion, and guided to $68 billion, and the stock fell anyway, sliding after hours on near-term demand worries, per StockAnalysis."
+        },
+        {
+          "title": "Bitcoin bounces but stays deep in the red",
+          "url": "https://www.fool.com/investing/2026/12/17/why-bitcoin-is-up-today/",
+          "sentence": "Bitcoin climbed back toward $47,000 early Saturday, up nearly 5% in 24 hours, but it is still down more than a quarter over the past month and sits near the floor of a 52-week range that tops out around $98,000, per The Motley Fool."
+        },
+        {
+          "title": "Next test: November inflation",
+          "url": "https://tradingeconomics.com/united-states/pce-price-index-monthly-change/news/527319",
+          "sentence": "The holiday-shortened week ahead brings November PCE, the Fed's preferred inflation gauge, which economists expect to tick higher — an awkward print for a market still hoping for 2027 rate cuts, per Trading Economics."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Russian strikes kill eight in Ukraine",
+          "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions",
+          "sentence": "At least eight people were killed across Ukraine as Russian strikes hit Zaporizhzhia and Kharkiv, prompting the EU to adopt a fresh sanctions package, per Al Jazeera."
+        },
+        {
+          "title": "UN deadlocks an 11th time on its next chief",
+          "url": "https://cp24.com/news/world/2026/12/17/with-time-running-out-un-fails-to-agree-on-a-successor-to-guterres-for-the-11th-time",
+          "sentence": "The Security Council again failed to agree on a successor to Secretary-General António Guterres, whose term ends this month, per The Associated Press."
+        },
+        {
+          "title": "Argentina scraps its 2027 primaries",
+          "url": "https://en.mercopress.com/2026/12/17/argentina-suspends-2027-primaries-and-expands-private-campaign-funding",
+          "sentence": "Argentina's Congress voted to suspend the 2027 presidential primaries, letting President Javier Milei run as a direct candidate, per MercoPress."
+        },
+        {
+          "title": "France forces its 2027 budget through",
+          "url": "https://www.letemps.ch/en/world/france/lecornu-government-survives-no-confidence-votes-thanks-to-the-temporary-goodwill-of-the-national-rally",
+          "sentence": "France's government survived fresh no-confidence votes after Prime Minister Sébastien Lecornu again used Article 49.3 to push the 2027 budget through parliament, per Le Temps."
+        },
+        {
+          "title": "Israeli strike kills UN peacekeepers in Syria",
+          "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria",
+          "sentence": "An Israeli artillery strike on a UN post in southern Syria killed several Nepalese peacekeepers, which the Israeli military called inadvertent as Nepal demanded an inquiry, per Al Jazeera."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "OpenAI's $20 billion round stalls",
+          "url": "https://valueaddvc.com/pulse/openai-20b-round-1-25t-valuation-ipo-2027-2026",
+          "sentence": "OpenAI has closed only about $11 billion of a targeted $20 billion round and trimmed its valuation to roughly $1.25 trillion, pushing any IPO into 2027, per ValueAdd VC."
+        },
+        {
+          "title": "Samsung lifts its Texas bet to $133 billion",
+          "url": "https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil",
+          "sentence": "Samsung raised its U.S. chip investment to $133 billion, adding three fabs at its Taylor, Texas campus to make 2-nanometer chips, per The Korea Times."
+        },
+        {
+          "title": "Cable alleges $1.2 billion in Nvidia chips reached China",
+          "url": "https://investinglive.com/stocks/us-cable-warned-1-2-billion-of-smuggled-ai-chips-and-hardware-had-reached-china/",
+          "sentence": "A State Department cable warned that at least $1.2 billion of smuggled Nvidia chips had reached China and that the Commerce Department acted on none of 12 flagged firms, per CBS News."
+        },
+        {
+          "title": "Google tightens AI access to Gmail and Drive",
+          "url": "https://thenextweb.com/news/google-workspace-ai-agents-mcp-servers-rules",
+          "sentence": "From February 1, outside AI agents must reach Gmail and Drive through Google's Workspace MCP servers and cannot keep account data beyond 30 days, per The Next Web."
+        },
+        {
+          "title": "Replit buys coding-agent maker Cline",
+          "url": "https://www.unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options/",
+          "sentence": "Replit acquired the coding-agent startup Cline in its largest acquisition to date, pushing deeper into enterprise AI coding tools, per Unite.AI."
+        }
+      ]
+    }
+  ]
+}
