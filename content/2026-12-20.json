@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-20",
+  "headline": "Kai, stocks rallied 3.3% this week straight into a Fed priced at 85% to hike again in January.",
+  "subline": "Oil rose 5% on the week after tanker attacks, bitcoin sits near $46,000 closing out its worst year since FTX, and November PCE lands in the holiday-shortened days ahead.",
+  "asof": "Markets closed · stocks, yields, gold and oil are Friday's close (Dec 18) · bitcoin as of ~6:40 AM ET Sunday · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500", "value": "7,301.33", "delta": "+1.46%", "dir": "up"},
+    {"label": "Nasdaq", "value": "24,888.18", "delta": "+1.92%", "dir": "up"},
+    {"label": "Dow", "value": "49,574.63", "delta": "+1.23%", "dir": "up"},
+    {"label": "10-yr yield", "value": "4.98%", "delta": "−1 bp", "dir": "down"},
+    {"label": "Gold", "value": "$3,673.60", "delta": "−1.63%", "dir": "down"},
+    {"label": "WTI crude", "value": "$81.25", "delta": "−0.32%", "dir": "down"},
+    {"label": "Bitcoin", "value": "$46,314", "delta": "−1.2%", "dir": "down"}
+  ],
+  "history": {"spx": 7301.33, "y10": 4.98, "btc": 46314},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Stocks cap a 3.3% week through record expiry",
+          "url": "https://www.metatradingclub.com/close-recap-dec-18-2026-stock-market-rally-micron-carnival/",
+          "sentence": "The S&P 500 gained 3.33% on the week and the Nasdaq 5.51%, with Friday's third straight advance absorbing a record quarterly options expiration, per MetaTrading Club's close recap."
+        },
+        {
+          "title": "Futures put 85% odds on a January hike",
+          "url": "https://www.kitco.com/news/article/2026-12-18/gold-falls-below-3650-silver-sheds-25-bank-japan-hikes-rates-us-dollar",
+          "sentence": "Markets price about an 85% chance of another quarter-point Fed hike in January on the CME FedWatch tool, expectations Kitco says kept pressure on gold and silver into the weekend."
+        },
+        {
+          "title": "The dollar's December grind continues",
+          "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-18",
+          "sentence": "The dollar index rose 0.38% Friday to 106.45, up 1.97% this month, helping push gold futures down 1.63% to $3,673.60, per CEO Economy's markets wrap."
+        },
+        {
+          "title": "Oil books a 5% week on tanker attacks",
+          "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/",
+          "sentence": "WTI settled at $81.25 and Brent at $90.01 — up 5.25% and 6.18% on the week — after renewed attacks on Middle East tankers revived supply concerns, per Reuters figures via EnergyNow."
+        },
+        {
+          "title": "Bitcoin steadies near $46,000",
+          "url": "https://www.coingecko.com/en/coins/bitcoin",
+          "sentence": "Bitcoin trades at $46,314 this morning, down 1.2% over 24 hours and 3.7% on the week, a quiet end to a very loud year for crypto, per CoinGecko."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Trump ties Korea troops to a trade deal",
+          "url": "https://www.ctvnews.ca/world/article/trump-threatens-to-pull-us-troops-from-south-korea-unless-the-two-countries-reach-a-deal-on-trade/",
+          "sentence": "President Trump threatened to pull U.S. troops from South Korea unless the two countries reach a trade deal, per AP reporting carried by CTV News."
+        },
+        {
+          "title": "Houthi strike cuts power in southern Saudi Arabia",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/",
+          "sentence": "A Houthi attack disrupted power supplies in Saudi Arabia's Jazan region, part of an escalating exchange of strikes with the Saudi-led coalition, per The National."
+        },
+        {
+          "title": "Drones strike three ships off Romania",
+          "url": "https://www.al-monitor.com/originals/2026/12/three-black-sea-ships-struck-drones-romania-says",
+          "sentence": "Romania said three commercial ships were struck by drones off its Black Sea coast, the latest in a series of attacks on merchant shipping near its waters, per Al-Monitor."
+        },
+        {
+          "title": "Mangione gets more than 35 years",
+          "url": "https://www.axios.com/2026/12/18/luigi-mangione-sentenced-ceo-killing",
+          "sentence": "Luigi Mangione was sentenced to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson, per Axios."
+        },
+        {
+          "title": "U.S. reportedly ties Serbia blasts to Russian spies",
+          "url": "https://newscura.com/global/timeline/2026-12-19",
+          "sentence": "U.S. officials are said to blame Russian spies for the deadly explosions at a Serbian explosives factory, per New York Times reporting carried in Newscura's digest."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "Google ships Gemini Helium at commodity prices",
+          "url": "https://venturebeat.com/ai/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+          "sentence": "Google's new fast model is priced at $1.50 per million input tokens and $7.50 out and runs at 251 tokens per second, per VentureBeat."
+        },
+        {
+          "title": "Claude Duet leaves research preview",
+          "url": "https://digitaltrends.com/computing/claude-duet-is-out-of-research-preview-and-open-to-anyone-on-a-paid-plan-in-150-countries",
+          "sentence": "Anthropic opened its proactive Claude Duet agent to anyone on a paid plan in 150 countries, ending its waitlisted research preview, per Digital Trends."
+        },
+        {
+          "title": "Amazon backs a dozen reactors for AI power",
+          "url": "https://aienews.org/digest/2026-12-19/",
+          "sentence": "Amazon plans to back a dozen small next-generation reactors at Vistra's Pennsylvania nuclear plant, per aienews.org's Friday digest."
+        },
+        {
+          "title": "DeepMind's interpretability lead quits with a warning",
+          "url": "https://www.unite.ai/neel-nanda-resigns-from-google-deepmind-and-urges-ai-slowdown/",
+          "sentence": "Neel Nanda resigned from Google DeepMind urging an AI slowdown, saying the field is moving too fast to solve safety in time, per Unite.AI."
+        },
+        {
+          "title": "Crypto closes its worst year since FTX",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/2026-crypto-worst-since-ftx-150000409.html",
+          "sentence": "Bitcoin heads into year-end down 47% in 2026, crypto's worst year since the FTX collapse, per Yahoo Finance."
+        }
+      ]
+    }
+  ]
+}
