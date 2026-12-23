@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-23",
+  "headline": "Kai, the inflation, growth and jobs numbers all land at 8:30 this morning, and the Fed's January hike rides on them.",
+  "subline": "Oil hands back its Hormuz spike after Trump plays down new strikes, chips stay heavy as the export bill reaches his desk, and bitcoin's rebound clears $47,000.",
+  "asof": "Pre-market · as of roughly 6:30–6:50 AM ET · 10-yr is Tuesday's close · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500 fut.", "value": "7,328.70", "delta": "+0.14%", "dir": "up"},
+    {"label": "Nasdaq 100 fut.", "value": "27,537.40", "delta": "+0.03%", "dir": "flat"},
+    {"label": "Dow fut.", "value": "49,965", "delta": "+0.37%", "dir": "up"},
+    {"label": "10-yr (Tue)", "value": "5.02%", "delta": "—", "dir": "flat"},
+    {"label": "Gold", "value": "$3,617.65", "delta": "+0.29%", "dir": "up"},
+    {"label": "WTI crude", "value": "$81.79", "delta": "−3.02%", "dir": "down"},
+    {"label": "Bitcoin", "value": "$47,191", "delta": "+3.6%", "dir": "up"}
+  ],
+  "history": {"spx": 7318.07, "y10": 5.02, "btc": 47191},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Core PCE, GDP and claims all land at 8:30",
+          "url": "https://ca.investing.com/news/stock-market-news/gdp-jobless-claims-and-pce-among-key-data-due-wednesday-93CH-5026321",
+          "sentence": "A holiday-compressed slate drops core PCE, final third-quarter GDP (forecast 4.3%), initial jobless claims (prior 181K) and durable goods together at 8:30 a.m. ET, with new home sales at 10, per Investing.com."
+        },
+        {
+          "title": "A January hike hangs on this morning's print",
+          "url": "https://www.fxempire.com/forecasts/article/gold-news-oil-driven-inflation-fears-keep-spot-gold-under-pressure-ahead-of-pce-1654393",
+          "sentence": "CME FedWatch puts the odds of a quarter-point January hike at 82.7%, per FXEmpire, and Reuters-cited forecasts see annual core PCE edging up to 3.4% while the headline rate eases to 3.7%."
+        },
+        {
+          "title": "Oil gives back the war spike",
+          "url": "https://arbiterz.com/oil-prices-today-brent-falls-to-90-91-wti-drops-to-81-79",
+          "sentence": "Brent fell 3.18% to $90.91 and WTI 3.02% to $81.79, per Arbiterz, after Trump said Washington has no immediate plan for further action on Iran and API data showed a surprise 2.48-million-barrel crude build."
+        },
+        {
+          "title": "Four-day rally ends on chips and a 5% yield",
+          "url": "https://que.com/wall-streets-four-day-rally-ends-as-chip-curbs-oil-spike-and-a-5-yield-collide/",
+          "sentence": "The S&P 500 slipped 0.42% to 7,318.07, the Nasdaq lost 1.08% and the 10-year held at 5.02% Tuesday as chip export curbs and the oil spike ended a four-day run, per wrap figures compiled by QUE.com."
+        },
+        {
+          "title": "Bitcoin claws back above $47,000",
+          "url": "https://www.coingecko.com/en/coins/bitcoin",
+          "sentence": "Bitcoin trades near $47,191, up 3.6% on the day and 7.7% on the week, per CoinGecko, recovering part of a December slide that Yahoo Finance ranks among the coin's worst months on record."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Record 13 ships attacked in a week near Hormuz",
+          "url": "https://www.marineinsight.com/strait-of-hormuz-record-weekly-ship-attacks/",
+          "sentence": "Thirteen vessels were attacked in a single week in and around the Strait of Hormuz and the Gulf, a record for the war, per Marine Insight."
+        },
+        {
+          "title": "Iran shuts government offices amid fuel shortages",
+          "url": "https://www.aninews.in/news/world/middle-east/iran-shuts-government-offices-for-3rd-time-in-dec-amid-fuel-shortages20261222113557/",
+          "sentence": "Iran closed government offices for the third time this month as wartime fuel shortages deepen, per ANI."
+        },
+        {
+          "title": "Massive storm threatens Christmas travel",
+          "url": "https://www.pbs.org/newshour/nation/winter-storm-could-interfere-with-holiday-travel-plans-nationwide",
+          "sentence": "A winter storm could interfere with holiday travel plans nationwide in the final days before Christmas, per PBS NewsHour."
+        },
+        {
+          "title": "Trump foundation eyes Red Cross headquarters",
+          "url": "https://www.nbcwashington.com/news/local/trump-library-foundation-red-cross-hq-white-house-post-reports/4190839/",
+          "sentence": "The Trump administration is weighing selling the Red Cross's historic Washington headquarters to the president's library foundation, per Washington Post reporting carried by NBC Washington."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "SpaceX completes first full recovery of an orbital rocket",
+          "url": "https://starlust.org/live/starship-flight-16-live-updates-from-starbase-texas-as-spacex-makes-2nd-attempt-to-catch-both-stages-mxw99b0k/",
+          "sentence": "Mechazilla caught Ship 43 at about 1:47 p.m. CT Tuesday, roughly 22 hours after a liftoff that also saw the booster caught, per Starlust — in Musk's words, \"the first time in history that an orbital rocket has been recovered in its entirety.\""
+        },
+        {
+          "title": "Unanimous chip-export bill meets a skeptical Trump",
+          "url": "https://stocktwits.com/news-articles/markets/equity/stock-market-futures-chip-selloff-pce-inflation-spcx-nvda-kodk-cohr/cNdKBoTRaIp",
+          "sentence": "The Export Controls Modernization Act cleared the House 331–0 after a unanimous Senate vote, per Stocktwits, and Trump told the WSJ the measure \"could drive these stocks down very substantially\" — Nvidia fell 4.6% Tuesday."
+        },
+        {
+          "title": "Anthropic and OpenAI ship new models hours apart",
+          "url": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html",
+          "sentence": "Anthropic launched Opus 5.6 and Sonnet 5.6 just hours after OpenAI unveiled GPT-Ada, per Yahoo Finance, on the same day Anthropic joined the Nasdaq-100 and slid more than 4%."
+        },
+        {
+          "title": "Kodak rallies on a return to microfilm",
+          "url": "https://stocktwits.com/news-articles/markets/equity/stock-market-futures-chip-selloff-pce-inflation-spcx-nvda-kodk-cohr/cNdKBoTRaIp",
+          "sentence": "Eastman Kodak rose more than 7% Tuesday on plans to resume microfilm manufacturing for offline archiving, per Stocktwits — print, it turns out, is the new cold storage."
+        }
+      ]
+    }
+  ]
+}
