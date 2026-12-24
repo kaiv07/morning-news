@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-24",
+  "headline": "Kai, Washington and Beijing just pushed the trade truce to July — six more months of quiet, delivered in time for the half-day.",
+  "subline": "Chips led Wednesday's rally, oil keeps easing as Iran fears recede, and a January Fed hike is now priced at 86%.",
+  "asof": "Pre-market · Wednesday closes, futures deltas as of ~5:45 AM ET · NYSE closes 1 p.m. today · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500 (Wed)", "value": "7,378.44", "delta": "fut. +0.21%", "dir": "up"},
+    {"label": "Nasdaq (Wed)", "value": "25,028.96", "delta": "fut. +0.26%", "dir": "up"},
+    {"label": "Dow (Wed)", "value": "50,106.46", "delta": "fut. +0.28%", "dir": "up"},
+    {"label": "10-yr (Wed)", "value": "5.03%", "delta": "+1 bp", "dir": "up"},
+    {"label": "Gold fut.", "value": "$3,670.25", "delta": "+1.43%", "dir": "up"},
+    {"label": "WTI crude", "value": "$80.92", "delta": "−0.47%", "dir": "down"},
+    {"label": "Bitcoin", "value": "$47,142", "delta": "+7.9% wk", "dir": "up"}
+  ],
+  "history": {"spx": 7378.44, "y10": 5.03, "btc": 47142},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "US and China extend trade truce to July 10",
+          "url": "https://newsable.asianetnews.com/markets/dow-s-p-500-futures-climb-nasdaq-futures-slip-overnight-after-china-trade-truce-ahead-of-christmas-weekend-usar-mp-dis-nuai-in-focus-articleshow-s014eud",
+          "sentence": "Treasury Secretary Bessent and Trade Representative Greer extended the Busan Agreement six months past its January 10 lapse date, per Stocktwits, and chips carried Wednesday's relief rally — Nvidia rose more than 4% and the Dow closed above 50,000."
+        },
+        {
+          "title": "January hike odds climb to 86% after PCE",
+          "url": "https://newsable.asianetnews.com/markets/dow-s-p-500-futures-climb-nasdaq-futures-slip-overnight-after-china-trade-truce-ahead-of-christmas-weekend-usar-mp-dis-nuai-in-focus-articleshow-s014eud",
+          "sentence": "November core PCE rose 0.2% on the month — about 3.4% on the year — with real spending up 0.3%, per Stocktwits, and CME FedWatch now puts an 86.1% probability on the Fed hiking to 4.25%–4.50% in January."
+        },
+        {
+          "title": "Oil extends its slide as Iran fears recede",
+          "url": "https://www.tipranks.com/news/stock-market-today-dec-24-markets-prep-for-a-holiday-shortened-trading-week",
+          "sentence": "WTI trades near $80.92 and Brent near $90.35 this morning, per TipRanks, extending the drop of more than 3% that followed Trump ruling out immediate military action against Iran."
+        },
+        {
+          "title": "Bitcoin holds $47,000, still down 46% this year",
+          "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-24-2026-btc-trades-at-47142-4378-lakh-will-bitcoin-surge-higher-or-face-another-price-correction-check-latest-cryptocurrency-market-trends-more-340242/",
+          "sentence": "Bitcoin trades near $47,142 — up 7.9% on the week after the quantum-fear rebound but still down 46.4% for the year — per the Sunday Guardian, with spot-ETF outflows topping $900 million on the week."
+        },
+        {
+          "title": "A 1 p.m. close, and no data on the slate",
+          "url": "https://premarketdaily.com/2026/12/24/stock-futures-climb-on-china-trade-truce-while-crude-oil-extends-its-slide/",
+          "sentence": "The NYSE closes at 1 p.m. ET today and stays shut Friday, per Premarket Daily, and with jobless claims already out a day early at 181,000, the tape belongs to the truce."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Christmas storm snarls the year's busiest travel day",
+          "url": "https://abcnews.com/US/wireStory/christmas-eve-travelers-expect-heavy-rain-snow-eastern-139162547",
+          "sentence": "More than 10,000 flights were delayed and over 400 canceled Wednesday, per AP figures from FlightAware, as the system pushes flooding rain from New York to Maine today after blizzard conditions stranded drivers in Iowa."
+        },
+        {
+          "title": "Catherine Pollard set to be first woman to lead UN",
+          "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+          "sentence": "The Security Council unanimously recommended the Guyanese UN budget chief as caretaker secretary-general after 11 failed votes on a permanent successor, per Al Jazeera, with General Assembly ratification still ahead."
+        },
+        {
+          "title": "Trump hosts Israel's new PM at Mar-a-Lago",
+          "url": "https://www.timesofisrael.com/liveblog-december-22-2026/",
+          "sentence": "In his first meeting with Gadi Eisenkot, Trump said he would back Israel resuming fighting against Hamas if it does not disarm, per the Times of Israel."
+        },
+        {
+          "title": "Gaza cold kills a newborn as UN seeks $4.6 billion",
+          "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-23-2026",
+          "sentence": "A 12-day-old boy died of hypothermia in Gaza City, his father telling the AP there was no warmth and no electricity, as the UN appeals for $4.6 billion to reach 3 million people next year, per briefs carried by Havana Times."
+        },
+        {
+          "title": "ProPublica traces $366 million through Trump crypto firm",
+          "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-23-2026",
+          "sentence": "ProPublica reporting cited in Havana Times' briefs says the Trump family moved $366 million through World Liberty Financial, including about $42 million to Trump-linked accounts after one UAE fund's $80 million investment."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "Chip export bill now waits on a noncommittal Trump",
+          "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+          "sentence": "Asked whether he will sign the export-control bill Congress passed unanimously, Trump offered only a 'we'll see,' per ABC News — a decision that now sits awkwardly beside the trade truce he just extended."
+        },
+        {
+          "title": "Claude audit finds gaps in bitcoin's quantum shield",
+          "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+          "sentence": "Anthropic's review judged the proposed post-quantum backup mathematically sound but found wallets could satisfy the rules while skipping real protection, and worst-case block verification stretched from about 3 seconds to 33, per CoinDesk."
+        },
+        {
+          "title": "Anthropic shares snap their post-IPO slide",
+          "url": "https://newsable.asianetnews.com/markets/dow-s-p-500-futures-climb-nasdaq-futures-slip-overnight-after-china-trade-truce-ahead-of-christmas-weekend-usar-mp-dis-nuai-in-focus-articleshow-s014eud",
+          "sentence": "The stock rose nearly 11% Wednesday after its worst two-day drop since the November IPO, per Stocktwits, riding the chip-led truce rally."
+        },
+        {
+          "title": "A 180-megawatt lease for an unnamed AI buyer",
+          "url": "https://newsable.asianetnews.com/markets/dow-s-p-500-futures-climb-nasdaq-futures-slip-overnight-after-china-trade-truce-ahead-of-christmas-weekend-usar-mp-dis-nuai-in-focus-articleshow-s014eud",
+          "sentence": "New Era Energy & Digital rallied nearly 12% on a 15-year powered-land lease supplying 180 MW of critical IT capacity to an undisclosed AI company, per Stocktwits, then gave some of it back overnight."
+        },
+        {
+          "title": "Meta lets personal AI agents talk to each other",
+          "url": "https://www.bitdoze.com/news/2026-12-22/",
+          "sentence": "Meta's new Muse Network lets users' assistants coordinate calendars and share details with trusted contacts' agents — approval-gated, encrypted, and headed for WhatsApp, per Bitdoze's digest."
+        }
+      ]
+    }
+  ]
+}
