@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-25",
+  "headline": "Kai, the guns in Ukraine have gone mostly quiet for Christmas, and while the stock exchanges sleep, bitcoin is climbing back toward $50,000.",
+  "subline": "Markets are closed after a half-day in which all 11 S&P sectors rose; $10 billion in bitcoin options expire today, and a January Fed hike is priced at 85%.",
+  "asof": "Holiday edition · Thursday's closes; bitcoin as of 7:00 PM ET Thursday · US markets closed today, reopen Monday · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500 (Thu)", "value": "7,430.93", "delta": "+0.71%", "dir": "up"},
+    {"label": "Nasdaq (Thu)", "value": "25,187.15", "delta": "+0.63%", "dir": "up"},
+    {"label": "Dow (Thu)", "value": "50,539.15", "delta": "+0.86%", "dir": "up"},
+    {"label": "10-yr (Thu)", "value": "5.04%", "delta": "+1 bp", "dir": "up"},
+    {"label": "Gold", "value": "$3,637.04", "delta": "+0.31%", "dir": "up"},
+    {"label": "WTI crude", "value": "$80.53", "delta": "−0.93%", "dir": "down"},
+    {"label": "Bitcoin", "value": "$49,120", "delta": "+4.57%", "dir": "up"}
+  ],
+  "history": {"spx": 7430.93, "y10": 5.04, "btc": 49120.2},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Every S&P sector rose into the holiday",
+          "url": "https://avaloncapitalresearch.substack.com/p/closing-bell-dec-24-2026",
+          "sentence": "Thursday's half-day closed with all 11 sectors green after China's Commerce Ministry confirmed the trade truce now runs to July 2027, rate-sensitive real estate leading at +1.19%, per Avalon Capital Research — markets reopen Monday, when the Dallas Fed survey is the first data on the slate."
+        },
+        {
+          "title": "Thirty-year mortgage back up to 7.21%",
+          "url": "https://avaloncapitalresearch.substack.com/p/closing-bell-dec-24-2026",
+          "sentence": "Freddie Mac's average 30-year rate rose from 7.15% to 7.21% this week, per Avalon Capital Research, with the 10-year Treasury closing the half-day at 5.04%."
+        },
+        {
+          "title": "Costco books $489 million in tariff refunds",
+          "url": "https://www.eoption.com/market-review-december-24-2026/",
+          "sentence": "The refunds follow the Supreme Court decision striking down the Trump tariffs, per eOption's market review, which also puts the odds of a January Fed hike at 85%."
+        },
+        {
+          "title": "Ten billion dollars of bitcoin options expire today",
+          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-25-2026",
+          "sentence": "Short covering into the Christmas expiry carried bitcoin to $49,120 by 7 p.m. ET Thursday, up 4.57% on the day, per KuCoin's market report, which also notes Citigroup filed for structured notes tied to BlackRock's bitcoin ETF. Even after three weeks of recovery, the price sits far below November's highs above $76,000."
+        },
+        {
+          "title": "The quantum scare, three weeks on",
+          "url": "https://cryptobriefing.com/bitcoin-reclaims-46000-quantum-scare/",
+          "sentence": "Early December's crash — from above $76,000 in November to lows near $40,700, on fears that AI and quantum advances could crack crypto's cryptography — eased only after OpenAI and Anthropic jointly said the weaknesses posed no immediate public threat, per Crypto Briefing."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Ukraine's Christmas truce is largely holding",
+          "url": "https://thebostonreport.com/2026/12/25/morning-briefing-december-25-2026/",
+          "sentence": "Putin and Zelensky both say the 48-hour pause is holding despite reported violations, per The Boston Report, and it expires at 11:01 p.m. Friday local time."
+        },
+        {
+          "title": "Storm leaves outages and airport delays behind",
+          "url": "https://thebostonreport.com/2026/12/25/morning-briefing-december-25-2026/",
+          "sentence": "Christmas Eve wind forced ground stops at JFK, LaGuardia and Newark and cut power to about 13,000 Massachusetts customers, per The Boston Report."
+        },
+        {
+          "title": "Suicide bombing at Pakistani funeral kills 27",
+          "url": "https://thebostonreport.com/2026/12/25/morning-briefing-december-25-2026/",
+          "sentence": "The attacker struck mourners in Khyber Pakhtunkhwa, killing at least 27, and the Pakistani Taliban denies a role, per The Boston Report."
+        },
+        {
+          "title": "Kinshasa floods kill at least 115",
+          "url": "https://thebostonreport.com/2026/12/25/morning-briefing-december-25-2026/",
+          "sentence": "Four days of heavy rain in Congo's capital left at least 115 people dead and 12 missing, per The Boston Report."
+        },
+        {
+          "title": "Trump signs the first farm bill since 2018",
+          "url": "https://thebostonreport.com/2026/12/25/morning-briefing-december-25-2026/",
+          "sentence": "The bill signed Wednesday delays a SNAP cost shift by two years, expands ethanol sales and requires beef labeling, per The Boston Report."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "Trump says he will sign the chip bill",
+          "url": "https://thebostonreport.com/2026/12/25/morning-briefing-december-25-2026/",
+          "sentence": "He told NBC News on Thursday he will sign the Export Controls Modernization Act, which tightens limits on advanced chip sales to China, per The Boston Report."
+        },
+        {
+          "title": "OpenAI arms vetted red teams with GPT-6.2 Cyber",
+          "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+          "sentence": "The model scores 82.7% on ExploitBench PLUS against 36.5% for Claude Mythos 5.2 and is limited to select defense customers, per The Hacker News, which notes Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 the same week."
+        },
+        {
+          "title": "Google's Gemini Helium bets on cheap speed",
+          "url": "https://ainetwork.primesphereholdings.com/brief/2026-12-24",
+          "sentence": "The fast coding-and-subagents model carries a 1-million-token context window at $1.50 per million input tokens and $7.50 out, per the AI Network brief."
+        },
+        {
+          "title": "Altman asks Washington for an AI agency",
+          "url": "https://ainetwork.primesphereholdings.com/brief/2026-12-24",
+          "sentence": "He proposed a federal body that would oversee powerful models and require companies to show they are safe before release, per the AI Network brief."
+        },
+        {
+          "title": "Dutch court halts Meta's camera glasses",
+          "url": "https://thebostonreport.com/2026/12/25/morning-briefing-december-25-2026/",
+          "sentence": "An Amsterdam court stopped sales in the Netherlands and barred AI training on residents' recordings, and Meta says it will appeal, per The Boston Report."
+        }
+      ]
+    }
+  ]
+}
