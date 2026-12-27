@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-27",
+  "headline": "Kai, bitcoin's slide is now the longest bear market on record — 425 days and counting, with the price steady near $49,300.",
+  "subline": "Markets reopen Monday from the Christmas Eve rally; Wednesday's Fed minutes are the week's main event; core inflation is still running 3.4%.",
+  "asof": "Weekend edition · equities and gold are Thursday Dec 24 closes (markets closed Christmas Day) · bitcoin as of early Sunday · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500 (Thu)", "value": "7,430.93", "delta": "+0.71%", "dir": "up"},
+    {"label": "Nasdaq (Thu)", "value": "25,187.15", "delta": "+0.63%", "dir": "up"},
+    {"label": "Dow (Thu)", "value": "50,539.15", "delta": "+0.86%", "dir": "up"},
+    {"label": "10-yr (Thu)", "value": "5.03%", "delta": "±0 bp", "dir": "flat"},
+    {"label": "Gold (Thu)", "value": "$3,635.80", "delta": "+0.4%", "dir": "up"},
+    {"label": "WTI Feb (Thu)", "value": "$80.93", "delta": "−0.44%", "dir": "down"},
+    {"label": "Bitcoin (Sun)", "value": "$49,295", "delta": "−61% vs Oct '25 peak", "dir": "down"}
+  ],
+  "history": {"spx": 7430.93, "y10": 5.03, "btc": 49295},
+  "sections": [
+    {"title": "Markets & economy", "items": [
+      {"title": "Thursday closed green; Fed minutes loom Wednesday",
+       "url": "https://portfolio-terminal.com/markets/stock-market-close/december-24-2026",
+       "sentence": "The S&P 500 rose 0.71% to 7,430.93, the Nasdaq 0.63% to 25,187.15 and the Dow 0.86% to 50,539.15 in Thursday's shortened session with the 10-year flat at 5.03%, per Portfolio Terminal, and markets reopen Monday with December's Fed minutes due Wednesday, per Trading Economics."},
+      {"title": "Chip stocks sat out the rally",
+       "url": "https://strategitz.substack.com/p/global-markets-close-122426-trade",
+       "sentence": "AMD, Micron and Intel all fell Thursday on uncertainty over the chip export bill, Beijing is warning of \"resolute countermeasures\" if it becomes law, and WTI crude slipped 0.44% to $80.93, per Strategitz."},
+      {"title": "Hot inflation, weak confidence, 5% yields",
+       "url": "https://gsiexchange.com/treasury-yields-hold-above-5-as-gold-slips-under-3-600/",
+       "sentence": "November core PCE ran 3.4% year over year against a 3.8% headline, December consumer confidence missed at 92.2 versus 102.0 expected, and gold ended Thursday at $3,635.80, per GSI Exchange's weekly brief."},
+      {"title": "Bitcoin's bear market is the longest on record",
+       "url": "https://kucoin.com/news/flash/bitcoin-s-current-bear-market-hits-425-days-longest-on-record",
+       "sentence": "On-chain analyst Darkfost counts 425 days from the cycle peak to the December 5 low, surpassing the previous record of 406 days, per a BlockBeats report carried by KuCoin News."},
+      {"title": "The price: $49,295, down 61% from the peak",
+       "url": "https://cryptoticker.io/en/new-year-options-put-skew-bitcoin-price-49300/",
+       "sentence": "Bitcoin traded at $49,295 early Sunday — 61% below October 2025's record $126,080, under both its 50-day and 200-day averages, with the Fear & Greed Index at 16 — and Deribit's New Year put skew reads as holiday hedging rather than crash positioning, per CryptoTicker."}
+    ]},
+    {"title": "Top headlines", "items": [
+      {"title": "Finland says downed object was a Russian missile",
+       "url": "https://nationsmap.com/news/this-week/",
+       "sentence": "President Alexander Stubb said the object shot down over Finland on Christmas Day was likely a Russian cruise missile, per NationsMap's weekly review."},
+      {"title": "Boko Haram attack kills 56 Chadian soldiers",
+       "url": "https://nationsmap.com/news/this-week/",
+       "sentence": "Saturday's assault killed 56 soldiers, with about 200 militia members also reported dead, per NationsMap's weekly review."},
+      {"title": "Sheikh Hasina moves to end her Indian exile",
+       "url": "https://nationsmap.com/news/this-week/",
+       "sentence": "The former Bangladeshi prime minister planned to end her exile in India and return home on December 26, per NationsMap's weekly review."},
+      {"title": "Pakistan bans Al Jazeera from the country",
+       "url": "https://nationsmap.com/news/this-week/",
+       "sentence": "The Christmas Day ban drew criticism as a blow to press freedom, per NationsMap's weekly review."},
+      {"title": "Clint Eastwood, 1930–2026",
+       "url": "https://nationsmap.com/news/this-week/",
+       "sentence": "The Oscar-winning actor and director died Wednesday at 96, per NationsMap's weekly review."}
+    ]},
+    {"title": "Tech & AI", "items": [
+      {"title": "Huang lays out Nvidia's five open model lines",
+       "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-26-2026-anthropic-caps-its-own-models-nvidia-plots-five-frontiers-fd9",
+       "sentence": "In his first interview since returning as CEO, Jensen Huang named Nemotron, Cosmos, GR00T, Alpamayo and BioNeMo as Nvidia's open-model fronts and said language is next, per the AI Daily Digest on DEV."},
+      {"title": "GPT-Ada's first outside results look expensive to ignore",
+       "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-26-2026-anthropic-caps-its-own-models-nvidia-plots-five-frontiers-fd9",
+       "sentence": "Roughly 70 agents built a dependency-free JavaScript engine in Rust in two days, and GPU kernels the model rewrote cut equivalent inference costs from about $100 million to as low as $28 million, verified by SemiAnalysis, per the AI Daily Digest on DEV."},
+      {"title": "SK Hynix commits $10 billion to an AI fund",
+       "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-26-2026-anthropic-caps-its-own-models-nvidia-plots-five-frontiers-fd9",
+       "sentence": "A December 24 filing commits 13.4 trillion won, paid quarterly in cash through 2027, with more than half of free cash flow earmarked for shareholder returns, per the AI Daily Digest on DEV."},
+      {"title": "An 896-page AI manuscript takes on a Millennium problem",
+       "url": "https://patmcguinness.substack.com/p/ai-week-in-review-261226",
+       "sentence": "OpenAI posted a preprint claiming the rank equality in the Birch and Swinnerton-Dyer conjecture, one of the Clay Millennium Prize problems, per Patrick McGuinness's AI Week in Review."},
+      {"title": "Anthropic reports results of its 14-day pause",
+       "url": "https://patmcguinness.substack.com/p/ai-week-in-review-261226",
+       "sentence": "Use of its newest internal model for paused capabilities work fell to 0.3%, versus about 12% for the previous frontier model in its first two weeks — the first test of the company's self-imposed waiting period, per Patrick McGuinness's AI Week in Review."}
+    ]}
+  ]
+}
