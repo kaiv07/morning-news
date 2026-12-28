@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-28",
+  "headline": "Kai, the chip bill Trump wouldn't sign becomes law anyway — and the year's last trading week opens in the red.",
+  "subline": "Beijing's answer is the open question; the Treasury sells $139 billion of notes today, and Wednesday's Fed minutes will show the appetite for another hike.",
+  "asof": "Pre-market · as of ~6:40 AM ET Monday · index figures are futures; deltas vs Thursday Dec 24 closes · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500 fut", "value": "7,468", "delta": "−0.4%", "dir": "down"},
+    {"label": "Nasdaq 100 fut", "value": "28,076", "delta": "−0.7%", "dir": "down"},
+    {"label": "Dow fut", "value": "50,781", "delta": "−0.2%", "dir": "down"},
+    {"label": "10-yr yield", "value": "5.03%", "delta": "±0 bp vs Thu", "dir": "flat"},
+    {"label": "Gold (spot)", "value": "$3,601", "delta": "−0.6%", "dir": "down"},
+    {"label": "WTI (Feb)", "value": "$80.41", "delta": "—", "dir": "down"},
+    {"label": "Bitcoin", "value": "$48,874", "delta": "−40% in 2026", "dir": "down"}
+  ],
+  "history": {"spx": 7430.93, "y10": 5.03, "btc": 48874},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Futures slip as the chip law lands",
+          "url": "https://www.fxleaders.com/news/2026/12/28/dow-futures-slip-as-chip-export-friction-clouds-final-trading-week/",
+          "sentence": "Nasdaq 100 futures fell about 0.7% and Dow futures 0.2% in early Monday trade after Trump signaled he would let the chip-export bill become law without his signature, per FX Leaders."
+        },
+        {
+          "title": "Rare earths are Beijing's likeliest lever",
+          "url": "https://www.atfxcapital.com/en/analysis/market-news/20261228-daily-market-highlight",
+          "sentence": "ATFX's morning note says investors are watching for Beijing's response to the chip law — possible rare-earth export restrictions included — while WTI slipped to near $80.41 despite weekend Middle East clashes."
+        },
+        {
+          "title": "A $183 billion week tests the 5% ten-year",
+          "url": "https://que.com/183-billion-in-treasury-notes-and-the-fed-minutes-the-final-finance-test-of-2026-starts-monday/",
+          "sentence": "The Treasury sells $69 billion of two-year notes at 11:30 a.m. and $70 billion of five-years at 1 p.m. today, then $44 billion of seven-years Tuesday, with QUE.com putting the 10-year near 5.03% ahead of Wednesday's 2 p.m. Fed minutes."
+        },
+        {
+          "title": "Gold starts the week 0.6% lower",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-28-110950626.html",
+          "sentence": "Spot gold was $3,601 at 6 a.m. ET, down 0.6% from Thursday's close and about 20% below where it traded a year ago, per Yahoo Finance's commodities data."
+        },
+        {
+          "title": "Bitcoin limps into year-end near $48,000",
+          "url": "https://www.fxleaders.com/news/2026/12/28/bitcoin-stalls-below-49k-as-historic-downtrend-tests-2027-outlook/",
+          "sentence": "FX Leaders puts bitcoin in the upper $40,000s Monday — roughly 40% below its January start after December lows near $41,000 — pinned by a Fed that hiked into the 4.00–4.25% band and renewed ETF outflows, with Kalshi's year-end pricing clustered near $50,100."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Chip export law arrives without Trump's signature",
+          "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+          "sentence": "Trump said Sunday he will neither sign nor veto the Export Controls Modernization Act, which passed Congress unanimously after the Nvidia scandal — Axios reports a message sent on his behalf had warned the bill could lead to 'World War III.'"
+        },
+        {
+          "title": "Six hospitalized in targeted Sikh temple shooting",
+          "url": "https://www.wsls.com/news/national/2026/12/28/shooting-at-northern-california-sikh-temple-leaves-6-hospitalized/",
+          "sentence": "A shooting at a gurdwara in French Camp, California left six people hospitalized Sunday evening, and the San Joaquin County sheriff's office called the attack targeted and said one suspect is in custody, per an AP report carried by WSLS."
+        },
+        {
+          "title": "Nor'easter puts 60 million in its path today",
+          "url": "https://www.yahoo.com/news/weather-news/articles/super-el-ni-o-fueled-161155331.html",
+          "sentence": "The storm — forecast right at bomb-cyclone strength — pushes its flood risk up the I-95 corridor to Philadelphia, New York and Boston today, with 40–50 mph coastal gusts and another 1–2 inches of rain through Tuesday, per FOX Weather."
+        },
+        {
+          "title": "Warship filmed off Cuba as Trump weighs action",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
+          "sentence": "Cruise passengers filmed the USS Hershel 'Woody' Williams off Cuba's north coast as Trump said he would decide on military operations within 'the next couple of weeks,' and President Díaz-Canel answered that Cuba has reached high combat readiness, per Al Jazeera."
+        },
+        {
+          "title": "Court halts border wall work on tribal land",
+          "url": "https://www.yahoo.com/news/us/articles/monday-morning-december-28-2026-050000721.html",
+          "sentence": "A federal appeals court on Saturday temporarily blocked federal entry onto Tohono O'odham Nation lands — a dispute covering about 62 miles of the Arizona border — while it considers the Nation's emergency appeal, per Native News Online."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "Chip law reaches toolmakers' installed base",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5",
+          "sentence": "The new export law could require licenses even to service chip-making tools already installed in China — Benzinga notes KLA, Applied Materials and Lam Research each fell more than 5% when the House took the bill up."
+        },
+        {
+          "title": "Anthropic's next Opus refuses LLM bootstrapping",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64356336/openai-gpt-ada-anthropic",
+          "sentence": "Anthropic said its next Claude Opus will decline to help build large language models from scratch, drawing criticism from Nvidia, Elon Musk and Epic's Tim Sweeney, while Polymarket last week put 72% odds on a release by December 31, per Benzinga."
+        },
+        {
+          "title": "Anthropic holds 46% of LLM revenue; OpenAI stalls",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64356336/openai-gpt-ada-anthropic",
+          "sentence": "Counterpoint data cited by Benzinga puts Anthropic at about 46% of global LLM revenue versus OpenAI's 26.8% despite OpenAI's far larger user base, with the WSJ reporting OpenAI's annualized revenue has stalled near $50 billion ahead of its planned IPO."
+        },
+        {
+          "title": "GPT-Ada access talks run to nine figures",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64356336/openai-gpt-ada-anthropic",
+          "sentence": "OpenAI is weighing revenue-share and milestone-based pricing for GPT-Ada's invite-only Voyager program — Benzinga, citing Axios, says access deals under discussion for the top models run into nine figures."
+        }
+      ]
+    }
+  ]
+}
