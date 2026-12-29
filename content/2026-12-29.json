@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-29",
+  "headline": "Kai, America bombed a Havana shipyard and stocks barely moved — the 10-year at 5.10% is doing the worrying.",
+  "subline": "Cuba orders U.S. diplomats out; the Fed's December-meeting minutes land Wednesday with January hike odds near 83%; bitcoin holds just under $49,000.",
+  "asof": "Pre-market · as of ~6:15 AM ET Tuesday · index values are Monday's closes, deltas are early futures moves · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500", "value": "7,418.97", "delta": "−0.1% fut", "dir": "down"},
+    {"label": "Nasdaq", "value": "25,090.63", "delta": "−0.3% fut", "dir": "down"},
+    {"label": "Dow", "value": "50,481.92", "delta": "−0.2% fut", "dir": "down"},
+    {"label": "10-yr yield", "value": "5.10%", "delta": "+7 bp", "dir": "up"},
+    {"label": "Gold (spot)", "value": "$3,591", "delta": "−0.2%", "dir": "down"},
+    {"label": "Brent crude", "value": "$90.90", "delta": "+0.8%", "dir": "up"},
+    {"label": "Bitcoin", "value": "$48,612", "delta": "—", "dir": "flat"}
+  ],
+  "history": {"spx": 7418.97, "y10": 5.10, "btc": 48611.5},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Futures drift lower; yields and crude climb",
+          "url": "https://swissinfo.ch/eng/treasuries-fall,-stocks-waver-as-crude-oil-rises:-markets-wrap/92608019",
+          "sentence": "S&P 500, Nasdaq 100 and Dow futures slipped 0.1%, 0.3% and 0.2% early Tuesday while the 10-year Treasury yield rose about seven basis points toward 5.10% and Brent crude added 0.8% to $90.90 a barrel, with Bloomberg's wrap, carried by SWI swissinfo, citing thin year-end volumes and investors largely shrugging off the Cuba strikes."
+        },
+        {
+          "title": "Monday closed soft, with volatility creeping up",
+          "url": "https://premarketdaily.com/2026/12/29/treasuries-fall-while-nasdaq-futures-edge-higher-after-u-s-strike-on-cuba/",
+          "sentence": "The S&P 500 eased 0.16% to 7,418.97 on Monday, the Nasdaq fell 0.38% to 25,090.63, the Dow slipped 0.11% to 50,481.92 and the VIX rose 4.12% to 15.43, per PreMarket Daily's Bloomberg-sourced recap."
+        },
+        {
+          "title": "Fed minutes headline a holiday-shortened week",
+          "url": "https://www.wral.com/news/ap/7e08a-federal-reserve-minutes-dominate-a-holiday-shortened-week-providing-insight-into-inflation-fight/",
+          "sentence": "Minutes from the Fed's unanimous December rate hike arrive Wednesday and weekly jobless claims Thursday before markets close Friday for New Year's Day, with the AP noting inflation has held above 3% on higher oil and gasoline prices after the U.S. war with Iran."
+        },
+        {
+          "title": "Markets price an 83% chance of a January hike",
+          "url": "https://finscans.com/news/2026/12/29/gold-slips-below-3600-as-us-10-year-yield-hits-510-on",
+          "sentence": "CME FedWatch pricing implies an 83% probability of another quarter-point move in January after December's hike to 4.00–4.25%, per FinScans, which also has spot gold slipping below $3,600 to $3,590.65 as the 10-year touched its highest level since December 4."
+        },
+        {
+          "title": "Bitcoin steadies after Monday's stumble",
+          "url": "https://en.cryptonomist.ch/2026/12/28/bitcoin-price-drop-4/",
+          "sentence": "Monday's low near $47,690 capped a 3.8% fall in 24 hours that began before the Cuba announcement and coincided with Mt. Gox-linked wallets moving about 34,358 bitcoin, worth roughly $1.66 billion, per Arkham data cited by Cryptonomist. The deeper December slide traces to fears that AI could crack the encryption behind digital assets, which roiled crypto markets earlier this month, per Yahoo Finance."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "F-35s strike Havana shipyard; Trump cites drones",
+          "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
+          "sentence": "U.S. F-35s destroyed what Defense Secretary Pete Hegseth called offensive air and sea attack drones at a Havana naval shipyard in an overnight operation announced Monday — a threat Trump called direct to the homeland, weapons experts quoted by PBS NewsHour called overstated, and Cuba said one person was injured."
+        },
+        {
+          "title": "Cuba ruptures ties, orders U.S. diplomats out",
+          "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
+          "sentence": "President Miguel Díaz-Canel called Washington's reasoning slanderous and false and vowed to respond with force to any aggression, Foreign Minister Bruno Rodríguez declared diplomatic relations ruptured with a strict deadline for U.S. diplomats to leave, and the UN's António Guterres called the strikes a violation of international law, per PBS NewsHour."
+        },
+        {
+          "title": "Trump suggests the U.S. 'may go all the way'",
+          "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+          "sentence": "After the strike Trump suggested the U.S. 'may go all the way,' per ABC News, and PreMarket Daily quotes him warning that without a satisfactory outcome from talks, 'we're not finished.'"
+        },
+        {
+          "title": "Russia pounds Ukraine between holiday ceasefires",
+          "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/",
+          "sentence": "Russian attacks killed at least 10 people over the weekend and left Kyiv and five other regions partially without power, between the first and second of three U.S.-brokered truces, with the New Year pause set for December 30 to January 1, per the Kyiv Independent."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "Google joins Anthropic in walling off codebreaking",
+          "url": "https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html",
+          "sentence": "Google DeepMind began restricting its Gemini Carbon and Neon models from attacks on widely used encryption after talks with the U.S. government, following Anthropic's December 8 ban and OpenAI's on December 17, per Yahoo Finance, after the labs said they independently found weaknesses while testing unreleased models."
+        },
+        {
+          "title": "Nvidia says it will build frontier models",
+          "url": "https://www.techpowerup.com/356171/nvidia-plans-top-tier-ai-models-leaves-the-specializing-to-partners",
+          "sentence": "Jensen Huang, in his first interview since being reinstated, told the No Priors podcast that Nvidia is 'going to be a frontier AI model company,' with Nemotron 4 Super due in early 2027 and partners such as Perplexity and Mistral specializing the base models, per TechPowerUp."
+        },
+        {
+          "title": "China's top legislature takes up an AI law",
+          "url": "https://en.people.cn/n3/2026/1222/c90000-20531601.html",
+          "sentence": "The National People's Congress is weighing a proposal for a comprehensive national artificial intelligence law at its year-end session, per People's Daily."
+        },
+        {
+          "title": "Beijing warns of retaliation as chip law nears",
+          "url": "https://riorundown.substack.com/p/ai-news-dec-28-2026-ai-regulation",
+          "sentence": "Beijing warned Friday of retaliation and supply-chain disruption once the Export Controls Modernization Act takes effect January 1, and Trump says China has ended its pledge to buy U.S. farm exports such as wheat and soybeans, per the Rio Rundown's summary of the week's AI-policy news."
+        }
+      ]
+    }
+  ]
+}
