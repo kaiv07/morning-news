@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-30",
+  "headline": "Kai, today the Fed shows its work: the December minutes land at 2 p.m. with the 10-year holding above 5%.",
+  "subline": "The 10-year sits at 5.07% after touching 5.10% Tuesday; bitcoin holds near $48,550, roughly half its 2026 high; gold is closing out its worst year since 2013.",
+  "asof": "Pre-market · ~6:45 AM ET Wednesday · index values and deltas are Tuesday's closes; yield, gold, oil and bitcoin are early-morning quotes · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500", "value": "7,393.40", "delta": "−0.34%", "dir": "down"},
+    {"label": "Nasdaq", "value": "24,936.33", "delta": "−0.61%", "dir": "down"},
+    {"label": "Dow", "value": "50,455.94", "delta": "−0.05%", "dir": "flat"},
+    {"label": "10-yr yield", "value": "5.07%", "delta": "+5 bp", "dir": "up"},
+    {"label": "Gold (spot)", "value": "$3,561", "delta": "−0.09%", "dir": "flat"},
+    {"label": "WTI crude", "value": "$78.37", "delta": "−0.72%", "dir": "down"},
+    {"label": "Bitcoin", "value": "$48,550", "delta": "−1%", "dir": "down"}
+  ],
+  "history": {"spx": 7393.40, "y10": 5.07, "btc": 48550},
+  "sections": [
+    {"title": "Markets & economy", "items": [
+      {"title": "Fed minutes land at 2 p.m. today",
+       "url": "https://cryptoticker.io/en/fed-minutes-rate-hike-bitcoin-price-48500",
+       "sentence": "CryptoTicker notes the 2 p.m. ET release covers the December 8–9 meeting that raised rates a quarter point to 4.00–4.25% on a unanimous vote, and the tell is how many members lean toward another move at the January 26–27 meeting."},
+      {"title": "Futures hold steady ahead of the minutes",
+       "url": "https://www.ic.com/blog/u-s-futures-steady-ahead-of-fed-minutes-30th-december-2026-ic/",
+       "sentence": "IC Markets' morning note puts S&P 500 futures down 0.1% with the 10-year at 5.07%, gold near $3,561 and WTI crude at $78.37, with weekly US crude inventories due at 10:30 a.m. ET."},
+      {"title": "Ten-year touched 5.10% after heavy auctions",
+       "url": "https://econotimes.com/U-S-10-Year-Treasury-Yield-Hits-5-10-Before-Seven-Year-Note-Sale-1790482",
+       "sentence": "EconoTimes reports the 10-year reached 5.10% Tuesday from near 5.02% Monday, pressured by a $44 billion seven-year sale and a two-year auction that drew 4.864%, the highest for that maturity since May 2024."},
+      {"title": "Bitcoin steadies near $48,550 into year-end",
+       "url": "https://cryptoticker.io/en/fed-minutes-rate-hike-bitcoin-price-48500",
+       "sentence": "Per CryptoTicker, bitcoin trades near $48,550 — down about 21% over 30 days and roughly half its annual closing high near $97,000 — with spot ETFs headed for their first calendar year of net outflows at about $7.45 billion."},
+      {"title": "Santa skipped Broad and Wall this year",
+       "url": "https://fortune.com/2026/12/30/stocks-if-santa-claus-should-fail-to-call-bears-may-come-to-broad-and-wall/",
+       "sentence": "Fortune reports the S&P 500 has fallen since December 24 with no Santa rally in sight, and LPL's Adam Turnquist notes the year after a failed rally has averaged a 6.7% gain versus 10.2% after a positive one."}
+    ]},
+    {"title": "Top headlines", "items": [
+      {"title": "Trump hails 'extremely good' Cuba talks",
+       "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
+       "sentence": "Euronews reports Secretary Rubio is talking to Havana 'on a daily basis' after the first direct US strike on Cuba since 1961, with Trump saying some Cuban weapons technology 'could have' come from Iran."},
+      {"title": "Russia and Ukraine begin 1,400-prisoner swap",
+       "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344",
+       "sentence": "ABC News reports 700 prisoners a side begin changing hands in Belarus today during a two-day battlefield pause, the second of three planned around the holidays, even as Zelensky warns Russia is readying a 'new massive strike.'"},
+      {"title": "UN Security Council condemns the Cuba strike",
+       "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008916336",
+       "sentence": "SBS reports Russia and China branded the US strikes 'neo-colonialism' at an emergency session, while North Korea's Kim Jong Un condemned the attack but said he still holds good feelings toward Trump."},
+      {"title": "Back-to-back monster storms aim at California",
+       "url": "https://www.nhpr.org/2026-12-30/morning-news-brief",
+       "sentence": "NHPR's morning brief carries AP forecasts of several days of soaking rain and heavy mountain snow for California, while the East Coast is still digging out from the nor'easter."}
+    ]},
+    {"title": "Tech & AI", "items": [
+      {"title": "Hackers stole Gemini 4 code, Google says",
+       "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+       "sentence": "ABC News reports Alphabet told the SEC an attacker used an employee credential to reach a cloud test environment and steal code for the Gemini 4 Hydrogen and Carbon models, with no sign customer or training data was touched."},
+      {"title": "Cybersecurity stocks catch a breach bid",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-034723195.html",
+       "sentence": "Yahoo Finance reports Palo Alto Networks rose about 1.5% Tuesday as Wedbush argued AI-driven threats and rising security budgets favor the cybersecurity group."},
+      {"title": "AI CEOs summoned to Congress February 9",
+       "url": "https://bytebrief.ai/brief/2026-12-30",
+       "sentence": "ByteBrief, citing the New York Times, says incoming chair Frank Pallone set a February 9 House hearing on AI safety, with Musk, Altman, Zuckerberg, Pichai and Amodei called as witnesses."},
+      {"title": "SpaceX files for a 605-satellite Lunarlink",
+       "url": "https://bytebrief.ai/brief/2026-12-30",
+       "sentence": "ByteBrief, citing Reuters, says Monday's FCC filing sketches 288 satellites around the Moon and 317 more between Earth and the Moon, each weighing about 2.5 tonnes."},
+      {"title": "NHTSA widens Tesla door-handle probe to 3.7M",
+       "url": "https://bytebrief.ai/brief/2026-12-30",
+       "sentence": "ByteBrief reports the investigation now covers 3.7 million vehicles from 2013 through 2026, after 34 complaints that dead 12-volt batteries left people, children included, trapped inside."}
+    ]}
+  ]
+}
