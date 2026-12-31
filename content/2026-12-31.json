@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-31",
+  "headline": "Kai, 2026 closes with oil up 5% on Iran and the ten-year set for its first year-end above 5% since 2001.",
+  "subline": "Hawkish minutes — most officials see more hikes in 2027 — met an overnight oil spike; futures sit about 0.4% lower, bitcoin bounced 7%, and jobless claims land this morning, the year's last print.",
+  "asof": "Pre-market · ~6:45 AM ET Thursday · index values and deltas are Wednesday's closes, with futures ~0.4% lower early · yield, gold, oil and bitcoin are early-morning quotes · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500", "value": "7,331.44", "delta": "−0.8%", "dir": "down"},
+    {"label": "Nasdaq", "value": "24,729.82", "delta": "−0.8%", "dir": "down"},
+    {"label": "Dow", "value": "49,962.51", "delta": "−1%", "dir": "down"},
+    {"label": "10-yr yield", "value": "5.14%", "delta": "+8 bp", "dir": "up"},
+    {"label": "Gold (spot)", "value": "$3,549.95", "delta": "+0.81%", "dir": "up"},
+    {"label": "WTI crude", "value": "$80.58", "delta": "+5.5%", "dir": "up"},
+    {"label": "Bitcoin", "value": "$51,253", "delta": "+7%", "dir": "up"}
+  ],
+  "history": {"spx": 7331.44, "y10": 5.14, "btc": 51253},
+  "sections": [
+    {"title": "Markets & economy", "items": [
+      {"title": "Oil jumps 5% as Trump weighs new Iran strikes",
+       "url": "https://www.tipranks.com/news/wall-street-braces-for-final-trading-day-of-2026-as-oil-prices-jump-5",
+       "sentence": "TipRanks, relaying a New York Times report cited by Reuters, says Brent rose 5.3% to $89 and WTI 5.5% to $80.58 on word the president is weighing further strikes on Iran, with Houthi attacks on Saudi energy sites adding to the supply risk."},
+      {"title": "Ten-year heads for first 5% year-end since 2001",
+       "url": "https://www.tokenpost.com/news/investing/84628",
+       "sentence": "TokenPost puts the 10-year at 5.139% early Thursday, up 8 basis points, with the 30-year at 5.555% — on track to finish a year above 5% for the first time since 2001."},
+      {"title": "Dow slips under 50,000 into the final session",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html",
+       "sentence": "AP's tally has Wednesday closing at 7,331.44 on the S&P 500 and 49,962.51 on the Dow, a third straight loss that still leaves the S&P up 7.1% for 2026 with one session to go."},
+      {"title": "Gold firms as rates and Iran collide",
+       "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-31-110923931.html",
+       "sentence": "Yahoo Finance's 6 a.m. ET quote puts spot gold at $3,549.95, up 0.81% from Wednesday's $3,521.41 close."},
+      {"title": "Bitcoin bounces 7% to $51,000 into year-end",
+       "url": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations",
+       "sentence": "Crypto.news reports bitcoin rose 7% in 24 hours to about $51,253 as some $343 million in shorts were liquidated and developers narrowed differences on the Waystone quantum-resistance upgrade. The move puts the weekly gain at 8.4%, with Glassnode flagging $51,000 as the resistance band to watch — a kinder year-end print for anyone still holding."}
+    ]},
+    {"title": "Top headlines", "items": [
+      {"title": "Iran says seven tankers hit mines in Hormuz",
+       "url": "https://www.yahoo.com/news/world/articles/iran-says-seven-tankers-caught-072201633.html",
+       "sentence": "Reuters reports Iran's army, via state media, says seven tankers caught fire after striking naval mines since 11:30 p.m. Wednesday — a claim Reuters could not verify — days after the US said it destroyed an Iranian drone suspected of laying mines in the strait."},
+      {"title": "New Year truce begins with 700 more POWs swapped",
+       "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
+       "sentence": "AP reports a two-day ceasefire took effect at midnight Moscow time, with 350 prisoners a side exchanged Wednesday and the same number due in Belarus today, part of holiday swaps meant to return more than 3,400 in all."},
+      {"title": "Atmospheric river puts the Rose Parade in doubt",
+       "url": "https://www.cbsnews.com/losangeles/news/significant-southern-california-atmospheric-river-storm-new-years-iconic-events-limbo/",
+       "sentence": "CBS Los Angeles reports forecasts of 7.63 inches of rain in Los Angeles and 8 to 16 in the foothills through Saturday, with warnings of life-threatening flooding as officials weigh delaying a parade never postponed for weather in its 138-year history."},
+      {"title": "Clear and cold for the ball drop tonight",
+       "url": "https://secretnyc.co/times-square-nye-weather-forecast-2027/",
+       "sentence": "Secret NYC relays an NWS outlook of mostly clear skies and mid-to-upper 30s in Times Square at midnight, with viewing areas opening at 3 p.m."}
+    ]},
+    {"title": "Tech & AI", "items": [
+      {"title": "Anthropic says it foiled Gemini-style hack attempts",
+       "url": "https://benzinga.com/markets/tech/26/12/64522407/anthropic-hacking-ai-cybersecurity",
+       "sentence": "Benzinga, citing Reuters, reports Anthropic detected and stopped intrusions resembling the Gemini 4 code theft — models, weights and customer data untouched — while Mistral disclosed a testing-environment incident of its own."},
+      {"title": "SpaceX fed Claude outputs into Grok for a year",
+       "url": "https://dev.to/trillioniar_s_14a3c313e14/daily-ai-news-today-dec-31-the-receipts-dont-match-the-pitch-4j28",
+       "sentence": "Daily AI News relays a New York Times report that SpaceX engineers piped Claude outputs into Grok's training for over a year, stopping near 100,000 of a planned 1 million coding examples, with Anthropic emerging holding audit rights."},
+      {"title": "Oracle lines up $15.7 billion for OpenAI chips",
+       "url": "https://dev.to/trillioniar_s_14a3c313e14/daily-ai-news-today-dec-31-the-receipts-dont-match-the-pitch-4j28",
+       "sentence": "The Information, in the same roundup, reports Oracle arranged up to $15.7 billion from Broadcom to fund purchases of OpenAI's Jalapeño inference chips, drawable through March 2029 at a fixed 5.5%."},
+      {"title": "Yardeni: Nvidia's free models threaten Anthropic's run",
+       "url": "https://finance.biggo.com/news/9043b4f7-ebe2-48e2-8999-5873148fede8",
+       "sentence": "BigGo Finance reports Ed Yardeni told Fox Business that Nvidia's open-model push could be 'very bad for Anthropic and OpenAI,' with Anthropic shares up 67% in a month to $153.31 against an $83 November IPO price."},
+      {"title": "The neocloud credit math turns ugly",
+       "url": "https://dev.to/trillioniar_s_14a3c313e14/daily-ai-news-today-dec-31-the-receipts-dont-match-the-pitch-4j28",
+       "sentence": "Per Bloomberg and Verge reporting in the same roundup, CoreWeave's debt more than tripled in a year with an estimated $27 billion cash burn ahead, and Nscale paused a West Virginia data center for Anthropic over financing."}
+    ]}
+  ]
+}
