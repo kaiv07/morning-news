@@ -1,0 +1,108 @@
+{
+  "date": "2027-01-01",
+  "headline": "Kai, the 2026 tally is in — S&P up 6.1%, gold down 17%, bitcoin near $49,000 — and 2027 opens to a mined strait and a fresh copper tariff.",
+  "subline": "Markets are closed for New Year's Day; Thursday capped a fourth straight down month for the S&P 500, the 10-year ended 2026 at 5.21%, and next week brings ISM Tuesday and December jobs Friday.",
+  "asof": "New Year's Day · markets closed · strip is Thursday Dec 31's close; bitcoin as of overnight, per CoinGecko · every figure links to its source below",
+  "strip": [
+    {"label": "S&P 500", "value": "7,265.61", "delta": "−0.90%", "dir": "down"},
+    {"label": "Nasdaq", "value": "24,493.17", "delta": "−0.96%", "dir": "down"},
+    {"label": "Dow", "value": "49,520.78", "delta": "−0.88%", "dir": "down"},
+    {"label": "10-yr yield", "value": "5.21%", "delta": "+0.15pp", "dir": "up"},
+    {"label": "Gold (Feb fut.)", "value": "$3,596.70", "delta": "+1.78%", "dir": "up"},
+    {"label": "Brent (Mar)", "value": "$90.33", "delta": "+7.13%", "dir": "up"},
+    {"label": "Bitcoin (live)", "value": "$49,105", "delta": "−4.2% (24h)", "dir": "down"}
+  ],
+  "history": {"spx": 7265.61, "y10": 5.21, "btc": 49105},
+  "sections": [
+    {
+      "title": "Markets & economy",
+      "items": [
+        {
+          "title": "Stocks end 2026 down on the day, up on the year",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
+          "sentence": "The S&P 500 fell 0.9% Thursday to 7,265.61, closing 2026 up 6.1% for the year, with the Dow up 3% and the Nasdaq up 5.4%, per the AP."
+        },
+        {
+          "title": "Ten-year ends the year at 5.21%, highest since 1999",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "sentence": "Treasury data put the 10-year at 5.21% at Thursday's close — the highest year-end level since 1999, and a fourth straight down month for the S&P 500 — after December's Fed minutes showed most officials expecting more hikes, per StockTitan's session report."
+        },
+        {
+          "title": "Brent settles up 7.1% at $90.33 on Hormuz mines",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "sentence": "March Brent settled up 7.13% at $90.33 after Iran's army said seven ships struck naval mines overnight, per AFP reporting via StockTitan, and energy was the only sector to close higher."
+        },
+        {
+          "title": "Gold bounced Thursday, still lost 17% in 2026",
+          "url": "https://www.el-fondo.com/en/news/gold-closes-at-359670-but-ends-2026-down-1714",
+          "sentence": "Comex February gold rose 1.78% Thursday to $3,596.70 yet still ended 2026 down 17.14% for the year, per El Fondo."
+        },
+        {
+          "title": "Bitcoin enters 2027 near $49,000",
+          "url": "https://www.cryptotimes.io/2027/01/01/bitcoin-enters-2027-near-49k-cryptoquant-projects-99k-price-with-post-quantum-caveat/",
+          "sentence": "Bitcoin trades near $49,105 this morning, down 4.2% over 24 hours per CoinGecko data cited by The Crypto Times, after Thursday's 6.7% jump past $51,000 on the post-quantum compromise faded — CryptoQuant's 2027 scenarios run $74,000 to $99,000."
+        }
+      ]
+    },
+    {
+      "title": "Top headlines",
+      "items": [
+        {
+          "title": "Iran says 112 vessels mined, strait stays closed",
+          "url": "https://www.dawn.com/news/2054178/112-vessels-damaged-by-naval-mines-east-of-strait-of-hormuz-iranian-navy-commander",
+          "sentence": "Iran's deputy navy commander claims over 112 vessels have been damaged by mines east of the Strait of Hormuz, which Tehran says must remain closed, per IRNA statements reported by Dawn."
+        },
+        {
+          "title": "UN Security Council members condemn Havana strikes",
+          "url": "https://www.democracynow.org/2026/12/30/headlines",
+          "sentence": "Security Council members condemned the US bombing of a Havana naval shipyard, and more than 100 international law experts also condemned the strike, per Democracy Now."
+        },
+        {
+          "title": "Copper tariff takes effect today; Canadian cars to 35%",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "sentence": "The 15% tariff on refined copper imports announced Thursday takes effect today — Comex copper jumped 10.06% and Freeport-McMoRan 12.53% on the news — and the White House raised the Canadian car tariff to 35%, per StockTitan."
+        },
+        {
+          "title": "Russia and Ukraine trade heavy blows before truce",
+          "url": "https://www.democracynow.org/2026/12/30/headlines",
+          "sentence": "Russian strikes knocked out power across Ukraine and Ukrainian drones killed at least 10 in Kursk ahead of a New Year's truce, with a 700-for-700 prisoner swap underway in Belarus, per Democracy Now."
+        },
+        {
+          "title": "AI chip export bill becomes law without signature",
+          "url": "https://www.democracynow.org/2026/12/30/headlines",
+          "sentence": "Trump declined to sign the AI chip export bill, which becomes law January 1 without his signature despite China's urging that he reject it, per Democracy Now."
+        }
+      ]
+    },
+    {
+      "title": "Tech & AI",
+      "items": [
+        {
+          "title": "Alphabet discloses theft of Gemini 4 code",
+          "url": "https://www.aiaffairs.com/audio/2026-12-30/",
+          "sentence": "An attacker stole code for two Gemini 4 models, Hydrogen and Carbon, from a cloud testing environment over Christmas, per an Alphabet SEC filing reported by AI Affairs, though Google says it found no tampering or customer-data access."
+        },
+        {
+          "title": "Oracle borrowing up to $15.7 billion for OpenAI chips",
+          "url": "https://goremy.ai/blog/articles/ai-news-this-week-2026-12-31",
+          "sentence": "Oracle has reportedly arranged to borrow up to $15.7 billion, with Broadcom backing most of the financing, to deploy the Jalapeño chips it developed with OpenAI, per The Information via Remy's weekly AI roundup."
+        },
+        {
+          "title": "FT: OpenAI missed internal fourth-quarter revenue targets",
+          "url": "https://goremy.ai/blog/articles/ai-news-this-week-2026-12-31",
+          "sentence": "OpenAI reportedly missed internal Q4 revenue targets as growth slowed — annualized revenue stood near $50 billion at end-September — and investors want cost cuts before a planned 2027 IPO, per the Financial Times."
+        },
+        {
+          "title": "SpaceX engineers used Claude to improve Grok",
+          "url": "https://goremy.ai/blog/articles/ai-news-this-week-2026-12-31",
+          "sentence": "New York Times reporting says SpaceX engineers spent over a year using Anthropic's Claude to improve Grok before access was cut in November, while Musk says he pulled access himself over 'tainted data' — the accounts conflict."
+        },
+        {
+          "title": "Five AI chief executives to testify February 9",
+          "url": "https://www.aiaffairs.com/audio/2026-12-30/",
+          "sentence": "Dario Amodei, Sam Altman, Sundar Pichai, Mark Zuckerberg and Elon Musk agreed to testify before the House Energy and Commerce Committee on February 9, per the AP."
+        }
+      ]
+    }
+  ]
+}
